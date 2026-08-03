@@ -1,0 +1,249 @@
+/* ============================================================
+   SPEAKERS SECTION — Featured Speakers
+   Own file, doesn't touch style.css / theme.css / countdown.css /
+   timeline.css / stats.css.
+   Reuses .clock-wrap / .clock-base / .needle-wrap (+ kaalchakraSpin,
+   already defined in theme.css) for the faint corner decoration —
+   nothing redefined here.
+   ============================================================ */
+
+.speakers-section{
+  position:relative;
+  overflow:hidden;
+  background: var(--bg);
+  padding:120px 48px;
+  border-top:1px solid var(--border);
+}
+
+/* faint rotating kaalchakra clock tucked in the corner */
+.speakers-clock-decor{
+  position:absolute;
+  right:-80px;
+  top:-80px;
+  width:420px;
+  height:420px;
+  opacity:0.05;
+  mix-blend-mode:screen;
+  pointer-events:none;
+  z-index:0;
+}
+.speakers-clock-decor .clock-wrap{ width:100%; height:100%; filter:none; }
+
+.speakers-header{
+  position:relative;
+  z-index:1;
+  max-width:720px;
+  margin:0 auto 64px;
+  text-align:center;
+}
+.speakers-header .eyebrow{ justify-content:center; margin:0 auto 14px; }
+.speakers-title{
+    font-family: var(--font-display);
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1;
+    text-transform: uppercase;
+
+    color: #EB0028;
+
+    text-shadow:
+        3px 3px 0 rgba(235,0,40,.30),
+        6px 6px 0 rgba(235,0,40,.10);
+}
+
+.speakers-sub{
+  margin-top:18px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size:18px;
+  line-height:1.7;
+  color: rgba(255,255,255,0.8);
+}
+
+.speakers-grid{
+  position:relative;
+  z-index:1;
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:32px;
+}
+
+.speaker-card{
+  position:relative;
+  min-height:620px;
+  background: var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:14px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  opacity:0;
+  transform: translateY(28px);
+  transition:
+    opacity .7s ease,
+    transform .7s cubic-bezier(.16,.84,.44,1),
+    border-color .3s ease;
+  transition-delay: calc(var(--i, 0) * 110ms);
+}
+.speaker-card.in-view{ opacity:1; transform:translateY(0); }
+.speaker-card:hover{ border-color: rgba(235,0,40,0.35); }
+
+/* corner accent, appears on hover */
+.speaker-card::after{
+  content:"";
+  position:absolute;
+  top:-10px; right:-10px;
+  width:20px; height:20px;
+  background: var(--red);
+  transform: rotate(45deg);
+  opacity:0;
+  transition: opacity .3s ease;
+  box-shadow: 0 0 16px rgba(235,0,40,0.6);
+  z-index:2;
+}
+.speaker-card:hover::after{ opacity:1; }
+
+/* ---------- photo ---------- */
+.speaker-photo{
+  position:relative;
+  aspect-ratio: 4 / 4;
+  background: linear-gradient(160deg, #1a1a1a, #0d0d0d);
+  overflow:hidden;
+}
+.speaker-photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+  filter:grayscale(1);
+  transition: filter .7s ease, transform .7s ease;
+}
+.speaker-card:hover .speaker-photo img{
+  filter:grayscale(0);
+  transform:scale(1.05);
+}
+
+/* shown until a real photo is dropped in — swap the commented
+   <img> in index.html back in and this just sits behind it, unused */
+.speaker-initials{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-family: var(--font-display);
+  font-size:64px;
+  color: rgba(255,255,255,0.12);
+  letter-spacing:0.04em;
+}
+
+.speaker-photo::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background: linear-gradient(to top, var(--bg-card) 0%, transparent 55%);
+  opacity:0.85;
+  pointer-events:none;
+}
+
+.speaker-topic{
+  position:absolute;
+  left:16px; right:16px; bottom:16px;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:8px 12px;
+}
+.speaker-topic-label{
+  display:block;
+  font-family: var(--font-mono);
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color: var(--red);
+  margin-bottom:3px;
+}
+.speaker-topic-text{
+  font-size:12.5px;
+  font-weight:500;
+  color: var(--white);
+  display:block;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+/* ---------- info ---------- */
+.speaker-info{
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.speaker-name{
+  font-family: var(--font-display);
+  font-size:26px;
+  letter-spacing:0.02em;
+  text-transform:uppercase;
+  color: var(--white);
+  transition: color .2s ease;
+}
+.speaker-card:hover .speaker-name{ color: var(--red); }
+.speaker-role{
+  margin-top:4px;
+  font-size:12px;
+  font-weight:600;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color: var(--red);
+}
+.speaker-bio{
+  margin-top:14px;
+  font-size:14px;
+  line-height:1.65;
+  color: var(--text-muted);
+  display:-webkit-box;
+  line-clamp:3;
+  -webkit-line-clamp:3;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+}
+.speaker-link{
+  margin-top:20px;
+  font-family: var(--font-body);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  color: var(--red);
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  transition: color .2s ease, gap .2s ease;
+}
+.speaker-link:hover{ color: var(--white); gap:9px; }
+
+/* ---------- footer CTA ---------- */
+.speakers-footer{
+  position:relative;
+  z-index:1;
+  text-align:center;
+  margin-top:64px;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px){
+  .speakers-grid{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px){
+  .speakers-section{ padding:80px 24px; }
+  .speakers-grid{ grid-template-columns: 1fr; }
+  .speakers-clock-decor{ width:260px; height:260px; right:-60px; top:-60px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .speaker-card{ transition:none !important; opacity:1 !important; transform:none !important; }
+}

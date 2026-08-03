@@ -1,0 +1,83 @@
+/* ============================================================
+   STATS SECTION — track record strip
+   Own file, doesn't touch style.css / theme.css / timeline.css.
+   ============================================================ */
+
+.stats-section{
+  position:relative;
+  overflow:hidden;
+  background: var(--bg);
+  padding:88px 24px;
+  border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+
+.stats-glow{
+  position:absolute;
+  left:50%; bottom:0;
+  width:1000px; height:320px;
+  margin-left:-500px;
+  background: radial-gradient(1000px 320px at 50% 100%, rgba(235,0,40,0.06) 0%, transparent 70%);
+  pointer-events:none;
+  z-index:0;
+}
+
+.stats-grid{
+  position:relative;
+  z-index:1;
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap:32px 24px;
+}
+
+.stat-item{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  text-align:center;
+  opacity:0;
+  transform: translateY(26px);
+  transition: opacity .7s ease, transform .7s cubic-bezier(.16,.84,.44,1);
+  transition-delay: calc(var(--i, 0) * 90ms);
+}
+.stat-item.in-view{ opacity:1; transform:translateY(0); }
+
+.stat-number{
+  font-family: var(--font-display);
+  font-size: clamp(52px, 7vw, 88px);
+  line-height:1;
+  color: var(--white);
+  font-variant-numeric: tabular-nums;
+}
+.stat-number .accent{ color: var(--red); }
+
+.stat-divider{
+  width:40px;
+  height:2px;
+  background: var(--red);
+  margin:12px 0 14px;
+}
+
+.stat-label{
+  font-family: var(--font-body);
+  font-weight:600;
+  font-size:12px;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color: var(--text-muted);
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 900px){
+  .stats-grid{ grid-template-columns: repeat(3, 1fr); row-gap:44px; }
+}
+@media (max-width: 560px){
+  .stats-section{ padding:64px 20px; }
+  .stats-grid{ grid-template-columns: repeat(2, 1fr); gap:36px 16px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .stat-item{ transition:none !important; opacity:1 !important; transform:none !important; }
+}

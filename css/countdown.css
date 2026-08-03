@@ -1,0 +1,167 @@
+/* ============================================================
+   COUNTDOWN SECTION — "THE CLOCK IS TICKING"
+   Own file, doesn't touch style.css / theme.css.
+   ============================================================ */
+
+.countdown-section{
+  position:relative;
+  overflow:hidden;
+  background:#050505;
+  padding: 112px 24px;
+  border-top: 1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* ---------- decorative left X, faint & transparent ---------- */
+.countdown-x-decor{
+  position:absolute;
+  left:-6%;
+  top:50%;
+  transform: translateY(-50%);
+  width:min(38vw, 480px);
+  opacity:0.14;
+  pointer-events:none;
+  z-index:0;
+}
+.countdown-x-decor img{
+  width:100%;
+  height:auto;
+  display:block;
+}
+
+/* ---------- decorative center clock watermark ---------- */
+.countdown-clock-decor{
+  position:absolute;
+  top:50%; left:50%;
+  transform: translate(-50%,-50%);
+  width:min(80vw, 1000px);
+  height:min(80vw, 1000px);
+  opacity:0.035;
+  pointer-events:none;
+  z-index:0;
+}
+.countdown-clock-wrap{
+  position:relative;
+  width:100%;
+  height:100%;
+  mix-blend-mode: screen;
+}
+.countdown-clock-base{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:contain;
+}
+.countdown-needle-wrap{
+  position:absolute;
+  left:44.7146%;
+  top:29.1630%;
+  width:9.6457%;
+  height:25.375%;
+  transform-origin:52.5369% 90.5273%;
+  animation: countdownNeedleSpin 40s linear infinite;
+}
+.countdown-needle-wrap img{
+  width:100%; height:100%; display:block;
+}
+@keyframes countdownNeedleSpin{
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ---------- content ---------- */
+.countdown-inner{
+  position:relative;
+  z-index:1;
+  max-width:1200px;
+  width:100%;
+  text-align:center;
+}
+.countdown-eyebrow{
+  font-family: var(--font-body);
+  font-weight:600;
+  font-size:13px;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color: var(--red);
+  margin-bottom:16px;
+}
+.countdown-title{
+  font-family: var(--font-display);
+  font-size: clamp(40px, 7vw, 96px);
+  line-height:0.95;
+  letter-spacing:0.01em;
+  color: var(--white);
+  margin-bottom:56px;
+}
+
+.countdown-grid{
+  display:grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap:20px;
+  max-width:1000px;
+  margin:0 auto;
+}
+
+.countdown-card{
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:40px 16px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  background: rgba(16,16,16,0.8);
+  backdrop-filter: blur(6px);
+  transition: border-color .4s ease, background .4s ease;
+}
+.countdown-card:hover{
+  border-color: rgba(235,0,40,0.4);
+  background: rgba(21,21,21,0.9);
+}
+.countdown-num{
+  font-family: var(--font-body);
+  font-weight:800;
+  font-size: clamp(44px, 7vw, 84px);
+  line-height:1;
+  color: var(--white);
+  margin-bottom:12px;
+  font-variant-numeric: tabular-nums;
+  transition: color .3s ease;
+}
+.countdown-card:hover .countdown-num{ color: var(--red); }
+.countdown-label{
+  font-family: var(--font-body);
+  font-weight:700;
+  font-size:12px;
+  letter-spacing:0.18em;
+  color: var(--red);
+}
+.countdown-dot{
+  position:absolute;
+  top:16px; right:16px;
+  width:8px; height:8px;
+  border-radius:50%;
+  background: var(--red);
+  opacity:0.3;
+  transition: opacity .3s ease;
+}
+.countdown-card:hover .countdown-dot{ opacity:1; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 768px){
+  .countdown-section{ padding:80px 16px; }
+  .countdown-grid{
+    grid-template-columns: repeat(2, 1fr);
+    gap:14px;
+  }
+  .countdown-card{ padding:28px 12px; }
+  .countdown-x-decor{ opacity:0.08; width:60vw; left:-20%; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .countdown-needle-wrap{ animation:none !important; }
+}

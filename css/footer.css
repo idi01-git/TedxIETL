@@ -1,0 +1,239 @@
+/* ============================================================
+   FOOTER
+   Own file, doesn't touch style.css / theme.css / countdown.css /
+   timeline.css / stats.css / speakers.css / venue.css.
+   ============================================================ */
+
+.footer{
+  position:relative;
+  overflow:hidden;
+  background:#050505;
+  border-top:1px solid var(--border);
+  padding:96px 24px 32px;
+}
+
+.footer-glow{
+  position:absolute;
+  right:-120px; bottom:-120px;
+  width:380px; height:380px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(235,0,40,0.1) 0%, transparent 70%);
+  filter: blur(90px);
+  pointer-events:none;
+}
+.footer-watermark{
+  position:absolute;
+  right:-40px; bottom:-160px;
+  font-family: var(--font-display);
+  font-size: 440px;
+  line-height:1;
+  color: rgba(235,0,40,0.035);
+  pointer-events:none;
+  user-select:none;
+}
+
+/* ---------- top grid ---------- */
+.footer-grid{
+  position:relative;
+  z-index:1;
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+  gap:56px;
+  padding-bottom:64px;
+  border-bottom:1px solid var(--border);
+}
+
+.footer-col.with-divider{
+  padding-left:32px;
+  border-left:1px solid var(--border);
+}
+
+/* ---------- brand column ---------- */
+.footer-logo{
+  display:inline-flex;
+  align-items:baseline;
+  gap:1px;
+  font-family: var(--font-display);
+}
+.footer-logo .tedx{ font-size:26px; color: var(--white); }
+.footer-logo .tedx sup{ font-size:11px; font-weight:400; margin-left:1px; }
+.footer-logo .place{ font-size:26px; color: var(--red); }
+
+.footer-tagline{
+  display:block;
+  font-family: var(--font-mono);
+  font-size:10px;
+  font-weight:700;
+  letter-spacing:0.2em;
+  text-transform:uppercase;
+  color: var(--red);
+  margin-top:12px;
+}
+.footer-desc{
+  margin-top:16px;
+  font-size:13.5px;
+  line-height:1.75;
+  color: var(--text-muted);
+  max-width:280px;
+}
+
+.footer-socials{
+  display:flex;
+  gap:10px;
+  margin-top:22px;
+}
+.footer-social{
+  width:34px; height:34px;
+  border-radius:8px;
+  background: rgba(255,255,255,0.05);
+  border:1px solid var(--border);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color: var(--white);
+  transition: background .2s ease, border-color .2s ease;
+}
+.footer-social svg{ width:16px; height:16px; }
+.footer-social:hover{ background: var(--red); border-color: var(--red); }
+
+/* ---------- heading shared by all columns ---------- */
+.footer-heading{
+  font-family: Inter;
+  font-size:13px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color: var(--red);
+  margin-bottom:22px;
+}
+
+/* ---------- quick links ---------- */
+.footer-links{
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+}
+.footer-links a{
+  font-size:13.5px;
+  color: rgba(255,255,255,0.68);
+  transition: color .2s ease;
+}
+.footer-links a:hover{ color: var(--red); }
+
+/* ---------- event info ---------- */
+.footer-info{ display:flex; flex-direction:column; gap:18px; }
+.footer-info-item{ display:flex; align-items:flex-start; gap:12px; }
+.footer-info-item svg{
+  width:16px; height:16px;
+  color: var(--red);
+  flex-shrink:0;
+  margin-top:2px;
+}
+.footer-info-label{
+  display:block;
+  font-size:13.5px;
+  font-weight:600;
+  color: var(--white);
+}
+.footer-info-value{
+  font-size:13px;
+  color: var(--text-muted);
+  line-height:1.5;
+}
+.footer-info-value a{ color:inherit; transition:color .2s ease; }
+.footer-info-value a:hover{ color: var(--red); }
+
+/* ---------- newsletter ---------- */
+.footer-newsletter-desc{
+  font-size:13.5px;
+  line-height:1.75;
+  color: var(--text-muted);
+  margin-bottom:18px;
+  max-width:280px;
+}
+.footer-form{ display:flex; gap:8px; }
+.footer-input-wrap{ position:relative; flex:1; min-width:0; }
+.footer-input-wrap svg{
+  position:absolute;
+  left:12px; top:50%;
+  transform: translateY(-50%);
+  width:15px; height:15px;
+  color: rgba(255,255,255,0.3);
+  pointer-events:none;
+}
+.footer-input{
+  width:100%;
+  background: var(--bg-card);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:11px 12px 11px 36px;
+  font-size:13px;
+  color: var(--white);
+  font-family: var(--font-body);
+  transition: border-color .2s ease;
+}
+.footer-input::placeholder{ color: rgba(255,255,255,0.3); }
+.footer-input:focus{ outline:none; border-color: rgba(235,0,40,0.5); }
+
+.footer-submit{
+  flex-shrink:0;
+  padding:0 18px;
+  border-radius:8px;
+  background: var(--red);
+  border:1px solid var(--red);
+  color: var(--white);
+  font-weight:700;
+  font-size:11px;
+  letter-spacing:0.1em;
+  text-transform:uppercase;
+  white-space:nowrap;
+  transition: box-shadow .2s ease, transform .2s ease, opacity .2s ease;
+}
+.footer-submit:hover{ box-shadow:0 0 20px rgba(235,0,40,0.45); transform:translateY(-1px); }
+.footer-submit:disabled{ opacity:0.6; cursor:not-allowed; transform:none; box-shadow:none; }
+
+.footer-form-msg{
+  margin-top:10px;
+  font-size:12px;
+  color: var(--text-muted);
+  min-height:16px;
+}
+.footer-form-msg.is-success{ color: var(--red); }
+
+/* ---------- bottom bar ---------- */
+.footer-bottom{
+  position:relative;
+  z-index:1;
+  max-width:1200px;
+  margin:0 auto;
+  padding-top:28px;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  font-size:11px;
+  color: rgba(255,255,255,0.35);
+}
+.footer-legal{ display:flex; align-items:center; gap:14px; }
+.footer-legal a{ transition:color .2s ease; }
+.footer-legal a:hover{ color: var(--white); }
+.footer-license{
+  max-width:280px;
+  text-align:right;
+  line-height:1.6;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px){
+  .footer-grid{ grid-template-columns: 1fr 1fr; gap:48px 32px; }
+  .footer-col.with-divider{ padding-left:0; border-left:none; }
+}
+@media (max-width: 640px){
+  .footer{ padding:72px 20px 24px; }
+  .footer-grid{ grid-template-columns: 1fr; gap:40px; }
+  .footer-watermark{ font-size:280px; right:-60px; bottom:-100px; }
+  .footer-bottom{ justify-content:center; text-align:center; }
+  .footer-license{ text-align:center; max-width:100%; }
+}

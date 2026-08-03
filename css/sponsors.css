@@ -1,0 +1,142 @@
+/* ============================================================
+   SPONSORS SECTION — infinite logo loop
+   Own file, doesn't touch style.css / theme.css / countdown.css /
+   timeline.css / stats.css / speakers.css / venue.css / footer.css.
+
+   Pure-CSS marquee: the track is duplicated once so translateX(-50%)
+   loops seamlessly, no rAF needed like the React LogoLoop reference.
+   Pauses on hover and on prefers-reduced-motion.
+   ============================================================ */
+
+.sponsors-section{
+  position:relative;
+  overflow:hidden;
+  background:#050505;
+  padding:112px 0 128px;
+  border-top:1px solid var(--border);
+}
+
+.sponsors-header{
+  position:relative;
+  z-index:1;
+  max-width:720px;
+  margin:0 auto 72px;
+  padding:0 24px;
+  text-align:center;
+  opacity:0;
+  transform: translateY(20px);
+  transition: opacity .8s ease, transform .8s cubic-bezier(.16,.84,.44,1);
+}
+.sponsors-header.in-view{ opacity:1; transform:none; }
+.sponsors-header .eyebrow{ justify-content:center; }
+.sponsors-title{
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 64px);
+  line-height:1;
+  color: var(--white);
+  text-transform:uppercase;
+}
+.sponsors-sub{
+  margin-top:16px;
+  font-size:16px;
+  color: var(--text-muted);
+}
+
+/* ---------- loop ---------- */
+.sponsors-loop{
+  position:relative;
+  width:100%;
+  overflow:hidden;
+}
+.sponsors-loop::before,
+.sponsors-loop::after{
+  content:"";
+  position:absolute;
+  top:0; bottom:0;
+  width:clamp(40px, 10vw, 160px);
+  z-index:2;
+  pointer-events:none;
+}
+.sponsors-loop::before{
+  left:0;
+  background: linear-gradient(to right, #050505 0%, transparent 100%);
+}
+.sponsors-loop::after{
+  right:0;
+  background: linear-gradient(to left, #050505 0%, transparent 100%);
+}
+
+.sponsors-track{
+  display:flex;
+  width:max-content;
+  animation: sponsorsScroll 38s linear infinite;
+}
+.sponsors-loop:hover .sponsors-track{ animation-play-state:paused; }
+
+@keyframes sponsorsScroll{
+  from{ transform:translateX(0); }
+  to{ transform:translateX(-50%); }
+}
+
+.sponsors-list{
+  display:flex;
+  align-items:center;
+}
+
+.sponsor-item{
+  flex:0 0 auto;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px;
+  padding:0 46px;
+}
+
+.sponsor-mark{
+  width:56px;
+  height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color: rgba(255,255,255,0.32);
+  transition: color .3s ease, transform .3s ease;
+}
+.sponsor-mark svg{ width:100%; height:100%; }
+.sponsor-item:hover .sponsor-mark{
+  color: var(--red);
+  transform: scale(1.08);
+}
+
+.sponsor-name{
+  font-family: var(--font-display);
+  font-size:16px;
+  letter-spacing:0.03em;
+  text-transform:uppercase;
+  color: rgba(255,255,255,0.55);
+  white-space:nowrap;
+  transition: color .3s ease;
+}
+.sponsor-item:hover .sponsor-name{ color: var(--white); }
+
+.sponsor-type{
+  font-family: var(--font-mono);
+  font-size:10px;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color: var(--text-faint);
+  white-space:nowrap;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 640px){
+  .sponsors-section{ padding:80px 0 96px; }
+  .sponsors-header{ margin-bottom:52px; }
+  .sponsor-item{ padding:0 30px; gap:10px; }
+  .sponsor-mark{ width:46px; height:46px; }
+  .sponsor-name{ font-size:14px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .sponsors-track{ animation:none !important; }
+  .sponsors-header{ transition:none !important; opacity:1 !important; transform:none !important; }
+}

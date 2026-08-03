@@ -1,0 +1,169 @@
+/* ============================================================
+   TIMELINE SECTION — EVENT ROADMAP
+   Own file, doesn't touch style.css / theme.css / countdown.css.
+   Reuses .clock-wrap / .needle-wrap / .clock-base / .clock-ring-glow
+   from theme.css so the same Kaalchakra wheel keeps ticking here.
+   ============================================================ */
+
+.timeline-section{
+  position:relative;
+  overflow:hidden;
+  background:#050505;
+  padding:112px 24px 128px;
+  border-top:1px solid var(--border);
+}
+
+.timeline-bg-glow{
+  position:absolute;
+  left:50%; top:42%;
+  width:900px; height:900px;
+  margin-left:-450px; margin-top:-450px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(235,0,40,0.08) 0%, transparent 70%);
+  filter: blur(100px);
+  pointer-events:none;
+  z-index:0;
+}
+
+/* ---------- header ---------- */
+.timeline-header{
+  position:relative;
+  z-index:1;
+  max-width:720px;
+  margin:0 auto 88px;
+  text-align:center;
+}
+.timeline-header .eyebrow{ justify-content:center; }
+.timeline-title{
+  font-family: var(--font-display);
+  font-size: clamp(40px, 7vw, 88px);
+  line-height:0.95;
+  color: var(--white);
+  margin-bottom:18px;
+}
+.timeline-sub{
+  font-size:16px;
+  line-height:1.7;
+  color: var(--text-muted);
+}
+
+.timeline-wrap{ position:relative; z-index:1; max-width:1180px; margin:0 auto; }
+
+/* ---------- desktop alternating grid ---------- */
+.timeline-desktop{
+  position:relative;
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 350px;
+  row-gap:40px;
+  padding:40px 0;
+}
+
+.timeline-clock-center{
+  position:absolute;
+  left:50%; top:50%;
+  transform:translate(-50%,-50%);
+  width:min(50vw,400px);
+  height:min(50vw, 400px);
+  z-index:4;
+  pointer-events:none;
+  opacity:0.92;
+}
+
+/* each event row: card + connecting line/dot toward the center clock */
+.tl-row{
+  display:flex;
+  align-items:center;
+  min-width:0;
+  opacity:0;
+  transition: opacity .8s ease, transform .8s cubic-bezier(.16,.84,.44,1);
+  transition-delay: calc(var(--i, 0) * 90ms);
+}
+.tl-row.tl-left{  grid-column:1; justify-content:flex-end; transform:translateX(-70px); }
+.tl-row.tl-right{ grid-column:2; justify-content:flex-start; transform:translateX(70px); }
+.tl-row.in-view{ opacity:1; transform:translateX(0); }
+
+.tl-connector{
+  display:flex;
+  align-items:center;
+  width:72px;
+  flex-shrink:0;
+}
+.tl-left .tl-connector{ flex-direction:row; }
+.tl-right .tl-connector{ flex-direction:row-reverse; }
+.tl-dot{
+  width:10px; height:10px;
+  border-radius:50%;
+  background: var(--red);
+  box-shadow:0 0 10px rgba(235,0,40,0.7);
+  flex-shrink:0;
+}
+.tl-line{
+  flex:1;
+  height:1px;
+  background: linear-gradient(90deg, rgba(235,0,40,0.55), rgba(235,0,40,0));
+}
+.tl-right .tl-line{ background: linear-gradient(270deg, rgba(235,0,40,0.55), rgba(235,0,40,0)); }
+
+.tl-card{
+  position:relative;
+  width:100%;
+  max-width:320px;
+  padding:26px 26px 28px;
+  border-radius:16px;
+  border:1px solid var(--border);
+  background: rgba(16,16,16,0.85);
+  backdrop-filter: blur(6px);
+  transition: border-color .3s ease, transform .3s ease;
+}
+.tl-card:hover{ border-color: rgba(235,0,40,0.4); transform:translateY(-4px); }
+.tl-icon{ color: var(--red); opacity:0.65; margin-bottom:16px; }
+.tl-icon svg{ width:22px; height:22px; display:block; }
+.tl-date{
+  display:block;
+  font-family: var(--font-mono);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:0.14em;
+  text-transform:uppercase;
+  color: var(--red);
+  margin-bottom:8px;
+}
+.tl-title{
+  font-family: var(--font-display);
+  font-size:24px;
+  letter-spacing:0.02em;
+  text-transform:uppercase;
+  color: var(--white);
+  margin-bottom:10px;
+}
+.tl-desc{
+  font-size:13.5px;
+  line-height:1.7;
+  color: var(--text-muted);
+}
+
+/* ---------- mobile: stacked list, no connectors, no clock ---------- */
+@media (max-width: 1024px){
+  .timeline-clock-center{ display:none; }
+  .timeline-desktop{
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+    padding:0;
+  }
+  .tl-row{ transform:translateY(40px); }
+  .tl-row.in-view{ transform:translateY(0); }
+  .tl-row.tl-left, .tl-row.tl-right{ justify-content:flex-start; }
+  .tl-connector{ display:none; }
+  .tl-card{ max-width:100%; border-left:3px solid var(--red-soft); }
+}
+
+@media (max-width: 640px){
+  .timeline-section{ padding:80px 16px; }
+  .timeline-header{ margin-bottom:56px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .tl-row{ transition:none !important; opacity:1 !important; transform:none !important; }
+}

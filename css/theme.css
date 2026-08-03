@@ -1,0 +1,173 @@
+/* ============================================================
+   THEME SECTION — KAALCHAKRA
+   Kept in its own file so hero styles (style.css) stay untouched.
+   ============================================================ */
+
+.theme-section{
+  position:relative;
+  overflow:hidden;
+  background: var(--bg-card);
+  padding: 100px 48px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ---------- background layers ---------- */
+.theme-bg{
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+}
+.theme-grid{
+  position:absolute;
+  inset:0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.016) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.016) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+.theme-glow-orb{
+  position:absolute;
+  top:50%; left:50%;
+  width:1100px; height:1100px;
+  margin-top:-550px; margin-left:-550px;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(235,0,40,0.1) 0%, rgba(235,0,40,0.04) 40%, transparent 70%);
+  animation: orbBreathe 8s ease-in-out infinite;
+}
+@keyframes orbBreathe{
+  0%, 100% { opacity:0.55; transform:scale(1); }
+  50%      { opacity:0.9;  transform:scale(1.04); }
+}
+.theme-ghost{
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  padding-left:32px;
+  user-select:none;
+}
+.theme-ghost span{
+  font-family: var(--font-display);
+  font-size: clamp(80px, 14vw, 210px);
+  line-height:0.88;
+  letter-spacing:-0.02em;
+  display:block;
+  color: rgba(235,0,40,0.05);
+}
+.theme-ghost .ghost-sub{
+  color: rgba(255,255,255,0.024);
+}
+.theme-divider{
+  position:absolute;
+  left:0; right:0;
+  bottom:0;
+  height:1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(235,0,40,0.28) 25%, rgba(235,0,40,0.6) 50%, rgba(235,0,40,0.28) 75%, transparent 100%);
+}
+
+/* ---------- layout ---------- */
+.theme-inner{
+  position:relative;
+  z-index:1;
+  max-width:1200px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap:60px;
+  align-items:center;
+}
+
+.theme-copy{ max-width:640px; }
+
+.theme-heading{ margin-top:16px; }
+.theme-title{
+  font-family: var(--font-display);
+  font-size: clamp(48px, 7vw, 100px);
+  line-height:0.9;
+  color: var(--red);
+  text-shadow: 3px 3px 0 rgba(235,0,40,0.3), 6px 6px 0 rgba(235,0,40,0.1);
+}
+.theme-subtitle{
+  margin-top:10px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: clamp(18px, 2vw, 24px);
+  color: rgba(255,255,255,0.8);
+}
+.theme-desc{
+  margin-top:20px;
+  font-size:15.5px;
+  line-height:1.75;
+  color: var(--text-muted);
+  max-width:560px;
+}
+.theme-cta{ margin-top:32px; }
+
+/* ---------- clock visual ---------- */
+.theme-visual{
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.clock-ring-glow{
+  position:absolute;
+  width:70%;
+  height:70%;
+  border-radius:50%;
+  background: radial-gradient(circle, rgba(235,0,40,0.35) 0%, transparent 70%);
+  filter: blur(50px);
+  animation: pulseGlow 6s ease-in-out infinite;
+}
+.clock-wrap{
+  position:relative;
+  width:min(100%, 440px);
+  aspect-ratio:1 / 1;
+  filter: drop-shadow(0 0 40px rgba(235,0,40,0.35));
+}
+.clock-base{
+  display:block;
+  width:100%;
+  height:100%;
+}
+.needle-wrap{
+  position:absolute;
+  left:44.7146%;
+  top:29.1630%;
+  width:9.6457%;
+  height:25.375%;
+  transform-origin:52.5369% 90.5273%;
+  animation: kaalchakraSpin 20s linear infinite;
+}
+.needle-wrap img{
+  width:100%; height:100%; display:block;
+}
+@keyframes kaalchakraSpin{
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 1024px){
+  .theme-inner{
+    grid-template-columns: 1fr;
+    gap:56px;
+    text-align:center;
+  }
+  .theme-copy{ max-width:100%; margin:0 auto; }
+  .theme-desc{ margin-left:auto; margin-right:auto; }
+  .theme-visual{ order:-1; }
+  .clock-wrap{ width:min(70vw, 360px); }
+}
+
+@media (max-width: 768px){
+  .theme-section{ padding:72px 24px; }
+  .theme-ghost span{ font-size: clamp(56px, 18vw, 100px); }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .needle-wrap, .theme-glow-orb, .clock-ring-glow{ animation:none !important; }
+}

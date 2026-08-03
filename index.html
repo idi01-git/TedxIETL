@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEDxIETLucknow — Kaalchakra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="css/countdown.css">
+<link rel="stylesheet" href="css/timeline.css">
+<link rel="stylesheet" href="css/stats.css">
+<link rel="stylesheet" href="css/speakers.css">
+<link rel="stylesheet" href="css/venue.css">
+<link rel="stylesheet" href="css/sponsors.css">
+<link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <a href="#" class="logo"><img src="assets/tedx-iet-lucknow-logo.png" alt="TEDxIETLucknow" class="logo-img"></a>
+  <ul class="nav-links">
+    <li><a href="#" class="active">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#speakers">Speakers</a></li>
+    <li><a href="#timeline">Timeline</a></li>
+    <li><a href="#venue">Venue</a></li>
+    <li><a href="#">Team</a></li>
+    <li><a href="#">Gallery</a></li>
+    <li><a href="#sponsors">Sponsors</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+  <a href="#" class="btn btn-solid nav-cta">Get Updates ↗</a>
+  <button class="nav-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+</nav>
+
+<section class="hero">
+
+  <!-- twinkling starfield -->
+  <div id="starfield" class="starfield-bg">
+    <div class="bg-grid"></div>
+    <div class="bg-glow"></div>
+    <div class="stars-layer-a">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+        <g id="layerA"></g>
+      </svg>
+    </div>
+    <div class="stars-layer-b">
+      <svg viewBox="0 0 100 100" preserveAspectRatio="xMidYMid slice">
+        <g id="layerB"></g>
+      </svg>
+    </div>
+  </div>
+
+  <!-- glowing lucknow museum artwork -->
+  <div class="museum-wrap">
+    <img src="assets/lucknow-museum-glow.png" alt="" class="museum-art" id="museumArt">
+    <div class="museum-glow-pulse"></div>
+  </div>
+
+  <!-- big glowing X -->
+  <div class="hero-x" aria-hidden="true">
+    <img src="assets/hero-x-3d.png" alt="" class="hero-x-img">
+  </div>
+
+  <div class="hero-content">
+    <p class="eyebrow"><span class="dot"></span>TEDxIETLucknow · 3RD EDITION</p>
+    <h1 class="hero-title">
+      <span class="line">IDEAS</span>
+      <span class="line">WORTH</span>
+      <span class="line red">SPREADING</span>
+    </h1>
+    <p class="hero-sub">A platform for the brightest minds to inspire, innovate, and ignite change.</p>
+
+    <div class="hero-tags">
+      <span class="theme-pill">KAALCHAKRA</span>
+      <span class="date-pill">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none"><rect x="1" y="1" width="10" height="10" rx="1" stroke="rgba(255,255,255,0.4)" stroke-width="1.2"/><line x1="1" y1="3.5" x2="11" y2="3.5" stroke="rgba(255,255,255,0.4)" stroke-width="1.2"/><line x1="4" y1="1" x2="4" y2="3.5" stroke="rgba(255,255,255,0.4)" stroke-width="1.2"/><line x1="8" y1="1" x2="8" y2="3.5" stroke="rgba(255,255,255,0.4)" stroke-width="1.2"/></svg>
+        DATE TBA
+      </span>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#" class="btn btn-solid">Explore More ↗</a>
+      <a href="#" class="btn btn-outline">Watch Past Talks ▶</a>
+    </div>
+  </div>
+
+  <div class="scroll-indicator">
+    <div class="scroll-line"><span></span></div>
+    <span class="scroll-label">SCROLL</span>
+  </div>
+</section>
+
+<!-- ================= STATS · TRACK RECORD ================= -->
+<section class="stats-section">
+  <div class="stats-glow" aria-hidden="true"></div>
+
+  <div class="stats-grid">
+
+    <div class="stat-item" style="--i:0">
+      <div class="stat-number" data-target="11" data-suffix="">11<span class="accent"></span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-label">Editions</div>
+    </div>
+
+    <div class="stat-item" style="--i:1">
+      <div class="stat-number" data-target="1000" data-suffix="+">1,000<span class="accent">+</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-label">Attendees</div>
+    </div>
+
+    <div class="stat-item" style="--i:2">
+      <div class="stat-number" data-target="50" data-suffix="M+">50<span class="accent">M+</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-label">Social Reach</div>
+    </div>
+
+    <div class="stat-item" style="--i:3">
+      <div class="stat-number" data-target="70" data-suffix="+">70<span class="accent">+</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-label">Speakers</div>
+    </div>
+
+    <div class="stat-item" style="--i:4">
+      <div class="stat-number" data-target="1" data-suffix="M+">1<span class="accent">M+</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat-label">Views</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= THEME · KAALCHAKRA ================= -->
+<section class="theme-section">
+  <div class="theme-bg" aria-hidden="true">
+    <div class="theme-grid"></div>
+    <div class="theme-glow-orb"></div>
+    <div class="theme-ghost">
+      <span>KAALCHAKRA</span>
+      <span class="ghost-sub">ETERNAL WHEEL</span>
+    </div>
+    <div class="theme-divider"></div>
+  </div>
+
+  <div class="theme-inner">
+    <div class="theme-copy">
+      <p class="eyebrow"><span class="dot"></span>THEME · 2025–26</p>
+
+      <div class="theme-heading">
+        <h2 class="theme-title">KAALCHAKRA</h2>
+        <p class="theme-subtitle">The Eternal Wheel of Time</p>
+      </div>
+
+      <p class="theme-desc">Kaalchakra represents the cycle of time, change and community. It reminds us that every moment holds the power to create impact and inspire the future.</p>
+      <p class="theme-desc">Under this central theme, TEDxIET Lucknow 2026 brings together cross-disciplinary perspectives. We explore how technology, design, and humanity intersect to write the chapters of tomorrow.</p>
+
+      <a href="#" class="btn btn-solid theme-cta">Know More ↗</a>
+    </div>
+
+    <div class="theme-visual">
+      <div class="clock-ring-glow"></div>
+      <div class="clock-wrap">
+        <img src="assets/clock-face.png" alt="Kaalchakra — the eternal wheel of time" class="clock-base">
+        <div class="needle-wrap">
+          <img src="assets/clock-needle.png" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SPEAKERS · FEATURED VOICES ================= -->
+<section id="speakers" class="speakers-section">
+  <div class="speakers-clock-decor" aria-hidden="true">
+    <div class="clock-wrap">
+      <img src="assets/clock-face.png" alt="" class="clock-base">
+      <div class="needle-wrap">
+        <img src="assets/clock-needle.png" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div class="speakers-header">
+    <p class="eyebrow"><span class="dot"></span>PRESENTING VOICES</p>
+    <h2 class="speakers-title">Featured Speakers</h2>
+    <p class="speakers-sub">Explore the pioneers and change-makers set to take the TEDxIET Lucknow stage.</p>
+  </div>
+
+  <div class="speakers-grid">
+
+    <!-- 1 -->
+    <div class="speaker-card" style="--i:0">
+      <div class="speaker-photo">
+        <!-- swap in a real photo when ready: <img src="assets/speaker-john.jpg" alt="Dr. John Smith"> -->
+        <span class="speaker-initials">JS</span>
+        <div class="speaker-topic">
+          <span class="speaker-topic-label">Talk Topic</span>
+          <span class="speaker-topic-text">AI at the Edge of Consciousness</span>
+        </div>
+      </div>
+      <div class="speaker-info">
+        <h3 class="speaker-name">Dr. John Smith</h3>
+        <p class="speaker-role">AI &amp; Cognitive Scientist</p>
+        <p class="speaker-bio">Leads neural interface research, probing the boundary between artificial general intelligence and human cognition.</p>
+        <a href="#" class="speaker-link">View Profile →</a>
+      </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="speaker-card" style="--i:1">
+      <div class="speaker-photo">
+        <span class="speaker-initials">ER</span>
+        <div class="speaker-topic">
+          <span class="speaker-topic-label">Talk Topic</span>
+          <span class="speaker-topic-text">Algorithms Beyond the Clockwork Universe</span>
+        </div>
+      </div>
+      <div class="speaker-info">
+        <h3 class="speaker-name">Elena Rostova</h3>
+        <p class="speaker-role">Quantum Computing Lead</p>
+        <p class="speaker-bio">Designs fault-tolerant quantum hardware, chasing computational speedups that could redefine molecular modeling.</p>
+        <a href="#" class="speaker-link">View Profile →</a>
+      </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="speaker-card" style="--i:2">
+      <div class="speaker-photo">
+        <span class="speaker-initials">MV</span>
+        <div class="speaker-topic">
+          <span class="speaker-topic-label">Talk Topic</span>
+          <span class="speaker-topic-text">Rewriting the Thermostat of Earth</span>
+        </div>
+      </div>
+      <div class="speaker-info">
+        <h3 class="speaker-name">Marcus Vance</h3>
+        <p class="speaker-role">Climate Tech Futurist</p>
+        <p class="speaker-bio">Builds atmospheric carbon capture systems and advises global consortia on rapid-deploy carbon sinks.</p>
+        <a href="#" class="speaker-link">View Profile →</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="speakers-footer">
+    <a href="#speakers" class="btn btn-outline">View All Speakers</a>
+  </div>
+</section>
+
+
+<!-- ================= COUNTDOWN ================= -->
+<section class="countdown-section">
+  <div class="countdown-x-decor" aria-hidden="true">
+    <img src="assets/countdown-x-gradient.png" alt="">
+  </div>
+
+  <div class="countdown-clock-decor" aria-hidden="true">
+    <div class="countdown-clock-wrap">
+      <img src="assets/clock-face.png" alt="" class="countdown-clock-base">
+      <div class="countdown-needle-wrap">
+        <img src="assets/clock-needle.png" alt="">
+      </div>
+    </div>
+  </div>
+
+  <div class="countdown-inner">
+    <p class="countdown-eyebrow">Counting Down to Impact</p>
+    <h2 class="countdown-title">THE CLOCK IS TICKING</h2>
+
+    <div class="countdown-grid">
+      <div class="countdown-card">
+        <span class="countdown-num" id="cd-days">00</span>
+        <span class="countdown-label">DAYS</span>
+        <span class="countdown-dot"></span>
+      </div>
+      <div class="countdown-card">
+        <span class="countdown-num" id="cd-hours">00</span>
+        <span class="countdown-label">HOURS</span>
+        <span class="countdown-dot"></span>
+      </div>
+      <div class="countdown-card">
+        <span class="countdown-num" id="cd-minutes">00</span>
+        <span class="countdown-label">MINUTES</span>
+        <span class="countdown-dot"></span>
+      </div>
+      <div class="countdown-card">
+        <span class="countdown-num" id="cd-seconds">00</span>
+        <span class="countdown-label">SECONDS</span>
+        <span class="countdown-dot"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TIMELINE · EVENT ROADMAP ================= -->
+<section id="timeline" class="timeline-section">
+  <div class="timeline-bg-glow" aria-hidden="true"></div>
+
+  <div class="timeline-header">
+    <p class="eyebrow"><span class="dot"></span>EVENT ROADMAP</p>
+    <h2 class="timeline-title">EVENT TIMELINE</h2>
+    <p class="timeline-sub">From registration to final curtain call — follow the Kaalchakra as it turns through the day.</p>
+  </div>
+
+  <div class="timeline-wrap">
+    <div class="timeline-desktop">
+
+      <!-- running clock, anchored center -->
+      <div class="timeline-clock-center" aria-hidden="true">
+        <div class="clock-wrap">
+          <img src="assets/clock-face.png" alt="" class="clock-base">
+          <div class="needle-wrap">
+            <img src="assets/clock-needle.png" alt="">
+          </div>
+        </div>
+      </div>
+
+      <!-- 1 · Registration -->
+      <div class="tl-row tl-left" style="--i:0">
+        <div class="tl-card">
+          <div class="tl-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="3.2"></circle><path d="M6 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"></path><path d="m9.2 9.2 1.6 1.6 3-3.2" opacity=".001"></path></svg>
+          </div>
+          <span class="tl-date">Jan 15 – Feb 15, 2026</span>
+          <h3 class="tl-title">Registration</h3>
+          <p class="tl-desc">Applications open for delegate seats and speaker proposals through the online portal.</p>
+        </div>
+        <div class="tl-connector"><span class="tl-dot"></span><span class="tl-line"></span></div>
+      </div>
+
+      <!-- 2 · Opening Ceremony -->
+      <div class="tl-row tl-right" style="--i:1">
+        <div class="tl-connector"><span class="tl-dot"></span><span class="tl-line"></span></div>
+        <div class="tl-card">
+          <div class="tl-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5 14.4 8l6 .7-4.4 4 1.2 5.9L12 15.8 6.8 18.6 8 12.7 3.6 8.7l6-.7Z"></path></svg>
+          </div>
+          <span class="tl-date">March 15, 2026 · 09:30 AM</span>
+          <h3 class="tl-title">Opening Ceremony</h3>
+          <p class="tl-desc">Welcome remarks from the organizing team and the inaugural lamp lighting.</p>
+        </div>
+      </div>
+
+      <!-- 3 · Talk Sessions -->
+      <div class="tl-row tl-left" style="--i:2">
+        <div class="tl-card">
+          <div class="tl-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2.5" width="6" height="11" rx="3"></rect><path d="M5.5 11a6.5 6.5 0 0 0 13 0"></path><line x1="12" y1="17.5" x2="12" y2="21.5"></line><line x1="8.5" y1="21.5" x2="15.5" y2="21.5"></line></svg>
+          </div>
+          <span class="tl-date">March 15, 2026 · 10:15 AM</span>
+          <h3 class="tl-title">Talk Sessions</h3>
+          <p class="tl-desc">The first lineup of speakers takes the stage to share ideas worth spreading.</p>
+        </div>
+        <div class="tl-connector"><span class="tl-dot"></span><span class="tl-line"></span></div>
+      </div>
+
+      <!-- 4 · Networking Break -->
+      <div class="tl-row tl-right" style="--i:3">
+        <div class="tl-connector"><span class="tl-dot"></span><span class="tl-line"></span></div>
+        <div class="tl-card">
+          <div class="tl-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13a3 3 0 0 1 0 6h-1"></path><path d="M4 9v6a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V9"></path><line x1="8" y1="3" x2="8" y2="5.5"></line><line x1="11.5" y1="3" x2="11.5" y2="5.5"></line></svg>
+          </div>
+          <span class="tl-date">March 15, 2026 · 01:00 PM</span>
+          <h3 class="tl-title">Networking Break</h3>
+          <p class="tl-desc">A relaxed mixer over refreshments for delegates and speakers to connect.</p>
+        </div>
+      </div>
+
+      <!-- 5 · Panel Discussion -->
+      <div class="tl-row tl-left" style="--i:4">
+        <div class="tl-card">
+          <div class="tl-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 15a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2Z"></path></svg>
+          </div>
+          <span class="tl-date">March 15, 2026 · 02:30 PM</span>
+          <h3 class="tl-title">Panel Discussion</h3>
+          <p class="tl-desc">Industry leaders sit down for a candid conversation on technology and society.</p>
+        </div>
+        <div class="tl-connector"><span class="tl-dot"></span><span class="tl-line"></span></div>
+      </div>
+
+      <!-- 6 · Closing Ceremony -->
+      <div class="tl-row tl-right" style="--i:5">
+        <div class="tl-connector"><span class="tl-dot"></span><span class="tl-line"></span></div>
+        <div class="tl-card">
+          <div class="tl-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5.5"></circle><path d="m8.7 12.6-1.4 7.9 4.7-2.6 4.7 2.6-1.4-7.9"></path></svg>
+          </div>
+          <span class="tl-date">March 15, 2026 · 04:30 PM</span>
+          <h3 class="tl-title">Closing Ceremony</h3>
+          <p class="tl-desc">Closing remarks, sponsor felicitations and a final group photograph.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- ================= SPONSORS · PARTNERS ================= -->
+<section id="sponsors" class="sponsors-section">
+
+  <div class="sponsors-header">
+    <p class="eyebrow"><span class="dot"></span>OUR PARTNERS</p>
+    <h2 class="sponsors-title">Our Sponsors</h2>
+    <p class="sponsors-sub">Powered by organizations that believe in ideas.</p>
+  </div>
+
+  <div class="sponsors-loop">
+    <div class="sponsors-track">
+
+      <ul class="sponsors-list" role="list">
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13a3 3 0 0 0 0 6v6a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2v-6a3 3 0 0 0 0-6v-6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2z"></path><line x1="20" y1="10" x2="20" y2="30" stroke-dasharray="2 4"></line></svg></span>
+          <span class="sponsor-name">BookMyShow</span>
+          <span class="sponsor-type">Experience Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="26" height="22" rx="2"></rect><line x1="12" y1="15" x2="28" y2="15"></line><line x1="12" y1="20" x2="28" y2="20"></line><line x1="12" y1="25" x2="22" y2="25"></line></svg></span>
+          <span class="sponsor-name">The Hindu</span>
+          <span class="sponsor-type">Media Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="4"></circle><circle cx="28" cy="20" r="4"></circle><circle cx="20" cy="28" r="4"></circle><circle cx="12" cy="20" r="4"></circle><circle cx="20" cy="20" r="3" fill="currentColor" stroke="none"></circle></svg></span>
+          <span class="sponsor-name">Ferns N Petals</span>
+          <span class="sponsor-type">Gifting Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 12c-10 0-16 6-16 16 10 0 16-6 16-16z"></path><path d="M12 28c6-6 10-10 16-16"></path></svg></span>
+          <span class="sponsor-name">Lemon Tree Hotels</span>
+          <span class="sponsor-type">Accommodation Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-7 8 7 8"></path><path d="M25 12l7 8-7 8"></path></svg></span>
+          <span class="sponsor-name">GeeksforGeeks</span>
+          <span class="sponsor-type">Education Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="12" height="12" rx="2"></rect><line x1="20" y1="8" x2="20" y2="14"></line><line x1="20" y1="26" x2="20" y2="32"></line><line x1="8" y1="20" x2="14" y2="20"></line><line x1="26" y1="20" x2="32" y2="20"></line></svg></span>
+          <span class="sponsor-name">Microsoft</span>
+          <span class="sponsor-type">Technology Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8c6 8 9 12.5 9 16.5A9 9 0 1 1 11 24.5C11 20.5 14 16 20 8z"></path></svg></span>
+          <span class="sponsor-name">Bisleri</span>
+          <span class="sponsor-type">Refreshment Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l28-11-9 28-5-10-10-4z"></path><path d="M25 9L15 24"></path></svg></span>
+          <span class="sponsor-name">MakeMyTrip</span>
+          <span class="sponsor-type">Travel Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="15" width="20" height="10" rx="1.5"></rect><path d="M13 15v-5h14v5"></path><rect x="14" y="24" width="12" height="8"></rect></svg></span>
+          <span class="sponsor-name">Printo</span>
+          <span class="sponsor-type">Printing Partner</span>
+        </li>
+      </ul>
+
+      <ul class="sponsors-list" role="list" aria-hidden="true">
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13a3 3 0 0 0 0 6v6a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2v-6a3 3 0 0 0 0-6v-6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2z"></path><line x1="20" y1="10" x2="20" y2="30" stroke-dasharray="2 4"></line></svg></span>
+          <span class="sponsor-name">BookMyShow</span>
+          <span class="sponsor-type">Experience Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="26" height="22" rx="2"></rect><line x1="12" y1="15" x2="28" y2="15"></line><line x1="12" y1="20" x2="28" y2="20"></line><line x1="12" y1="25" x2="22" y2="25"></line></svg></span>
+          <span class="sponsor-name">The Hindu</span>
+          <span class="sponsor-type">Media Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="4"></circle><circle cx="28" cy="20" r="4"></circle><circle cx="20" cy="28" r="4"></circle><circle cx="12" cy="20" r="4"></circle><circle cx="20" cy="20" r="3" fill="currentColor" stroke="none"></circle></svg></span>
+          <span class="sponsor-name">Ferns N Petals</span>
+          <span class="sponsor-type">Gifting Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 12c-10 0-16 6-16 16 10 0 16-6 16-16z"></path><path d="M12 28c6-6 10-10 16-16"></path></svg></span>
+          <span class="sponsor-name">Lemon Tree Hotels</span>
+          <span class="sponsor-type">Accommodation Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-7 8 7 8"></path><path d="M25 12l7 8-7 8"></path></svg></span>
+          <span class="sponsor-name">GeeksforGeeks</span>
+          <span class="sponsor-type">Education Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="12" height="12" rx="2"></rect><line x1="20" y1="8" x2="20" y2="14"></line><line x1="20" y1="26" x2="20" y2="32"></line><line x1="8" y1="20" x2="14" y2="20"></line><line x1="26" y1="20" x2="32" y2="20"></line></svg></span>
+          <span class="sponsor-name">Microsoft</span>
+          <span class="sponsor-type">Technology Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8c6 8 9 12.5 9 16.5A9 9 0 1 1 11 24.5C11 20.5 14 16 20 8z"></path></svg></span>
+          <span class="sponsor-name">Bisleri</span>
+          <span class="sponsor-type">Refreshment Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l28-11-9 28-5-10-10-4z"></path><path d="M25 9L15 24"></path></svg></span>
+          <span class="sponsor-name">MakeMyTrip</span>
+          <span class="sponsor-type">Travel Partner</span>
+        </li>
+        <li class="sponsor-item">
+          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="15" width="20" height="10" rx="1.5"></rect><path d="M13 15v-5h14v5"></path><rect x="14" y="24" width="12" height="8"></rect></svg></span>
+          <span class="sponsor-name">Printo</span>
+          <span class="sponsor-type">Printing Partner</span>
+        </li>
+      </ul>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= VENUE · LOCATION ================= -->
+<section id="venue" class="venue-section">
+  <div class="venue-glow" aria-hidden="true"></div>
+
+  <div class="venue-inner">
+    <div class="venue-copy venue-reveal" style="--i:0">
+      <p class="eyebrow"><span class="dot"></span>WHERE IDEAS COME TO LIFE</p>
+      <h2 class="venue-title">Location Venue</h2>
+      <p class="venue-desc">TEDxIET Lucknow will be hosted at the Pandit Ram Prasad Bismil Auditorium, on the main institutional campus of the Institute of Engineering and Technology (IET), Lucknow.</p>
+
+      <div class="venue-card">
+        <span class="venue-pin">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-7.5 7-12a7 7 0 0 0-14 0c0 4.5 7 12 7 12z"></path><circle cx="12" cy="9" r="2.6"></circle></svg>
+        </span>
+        <div>
+          <h3 class="venue-name">Pandit Ram Prasad Bismil Auditorium, IET Lucknow</h3>
+          <p class="venue-address">WW7R+F25, Sector F, Jankipuram,<br>Lucknow, Uttar Pradesh 226021</p>
+        </div>
+      </div>
+
+      <a href="https://www.google.com/maps/search/?api=1&query=Pandit+Ram+Prasad+Bismil+Auditorium%2C+IET+Lucknow%2C+WW7R%2BF25%2C+Sector+F%2C+Jankipuram%2C+Lucknow%2C+Uttar+Pradesh+226021" target="_blank" rel="noopener noreferrer" class="venue-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 21l9-4 9 4z"></path></svg>
+        View on Maps →
+      </a>
+    </div>
+
+    <div class="venue-map venue-reveal" style="--i:1">
+      <iframe title="Pandit Ram Prasad Bismil Auditorium, IET Lucknow — Map" src="https://maps.google.com/maps?q=Pandit+Ram+Prasad+Bismil+Auditorium%2C+IET+Lucknow%2C+WW7R%2BF25%2C+Sector+F%2C+Jankipuram%2C+Lucknow%2C+Uttar+Pradesh+226021&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-glow" aria-hidden="true"></div>
+  <span class="footer-watermark" aria-hidden="true">×</span>
+
+  <div class="footer-grid">
+
+    <!-- brand -->
+    <div class="footer-col">
+      <a href="#" class="footer-logo">
+        <span class="tedx">TED<sup>x</sup></span>
+        <span class="place">IET Lucknow</span>
+      </a>
+      <span class="footer-tagline">Ideas Change Everything</span>
+      <p class="footer-desc">TEDxIET Lucknow is an independently organized platform hosting breakthrough insights on technological futures, sustainability, and human systems.</p>
+
+      <div class="footer-socials">
+        <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.7 16h4.3L8.3 4z"></path><path d="M4 20l6.8-6.8m2.4-2.5L20 4"></path></svg>
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        </a>
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- quick links -->
+    <div class="footer-col with-divider">
+      <h4 class="footer-heading">Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#about">About TEDx</a></li>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#timeline">Schedule</a></li>
+        <li><a href="#venue">Venue</a></li>
+        <li><a href="#sponsors">Sponsors</a></li>
+        <li><a href="#faq">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- event info -->
+    <div class="footer-col with-divider">
+      <h4 class="footer-heading">Event Information</h4>
+      <ul class="footer-info">
+        <li class="footer-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M3 10h18"></path></svg>
+          <div><span class="footer-info-label">Event Date</span><span class="footer-info-value">November 15, 2026</span></div>
+        </li>
+        <li class="footer-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          <div><span class="footer-info-label">Venue</span><span class="footer-info-value">Pandit Ram Prasad Bismil Auditorium, IET Lucknow</span></div>
+        </li>
+        <li class="footer-info-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+          <div><span class="footer-info-label">Contact Us</span><span class="footer-info-value"><a href="mailto:info@tedxietlucknow.in">info@tedxietlucknow.in</a></span></div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- newsletter -->
+    <div class="footer-col with-divider">
+      <h4 class="footer-heading">Stay Updated</h4>
+      <p class="footer-newsletter-desc">Subscribe for ticketing windows and agenda announcements.</p>
+      <form id="footer-newsletter-form" class="footer-form">
+        <div class="footer-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg>
+          <input type="email" placeholder="Enter email" required autocomplete="off" class="footer-input">
+        </div>
+        <button type="submit" class="footer-submit">Subscribe</button>
+      </form>
+      <p id="footer-form-msg" class="footer-form-msg"></p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <div>&copy; <span id="footer-year">2026</span> TEDxIET Lucknow. All rights reserved.</div>
+    <div class="footer-legal">
+      <a href="#">Privacy Policy</a>
+      <span>|</span>
+      <a href="#">Terms &amp; Conditions</a>
+    </div>
+    <div class="footer-license">This independent TEDx event is operated under license from TED.</div>
+  </div>
+</footer>
+
+<script src="js/starfield.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/countdown.js"></script>
+<script src="js/timeline.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/speakers.js"></script>
+<script src="js/venue.js"></script>
+<script src="js/sponsors.js"></script>
+<script src="js/footer.js"></script>
+</body>
+</html>
