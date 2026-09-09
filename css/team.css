@@ -1,0 +1,1262 @@
+/* ==========================================================================
+   TEDxIET LUCKNOW - TEAM PAGE STYLES (Figma Nodes 1:5769 & 1:5863)
+   ========================================================================== */
+
+:root {
+  --bg-dark: #080808;
+  --bg-card: #0D0D0D;
+  --bg-card-hover: #121212;
+  --red-primary: #E62B1E;
+  --red-bright: #FF2E00;
+  --red-glow: rgba(230, 43, 30, 0.35);
+  --red-soft: rgba(230, 43, 30, 0.12);
+  --text-white: #FFFFFF;
+  --text-muted: #A0A0A0;
+  --text-faint: #555555;
+  --border-dark: rgba(255, 255, 255, 0.08);
+  --border-red: rgba(230, 43, 30, 0.3);
+  --font-display: "Bebas Neue", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body.team-page {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+/* ==========================================================================
+   HERO SECTION (Figma Node 1:5771)
+   ========================================================================== */
+.team-hero {
+  position: relative;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 140px 24px 90px;
+  overflow: hidden;
+  background-color: #080808;
+}
+
+/* Dedicated Background Layer for hero.png with Ultra-Smooth Fade-Out */
+.team-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0, 0, 0, 0.85) 78%, rgba(0, 0, 0, 0.3) 93%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 62%, rgba(0, 0, 0, 0.85) 78%, rgba(0, 0, 0, 0.3) 93%, transparent 100%);
+}
+
+.team-hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* Seamless multi-stop bottom feather overlay starting lower down */
+.team-hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, 
+    transparent 0%, 
+    transparent 58%, 
+    rgba(8, 8, 8, 0.35) 76%, 
+    rgba(8, 8, 8, 0.8) 92%, 
+    #080808 100%
+  );
+  pointer-events: none;
+}
+
+.team-hero-glow {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 650px;
+  height: 650px;
+  background: radial-gradient(circle, rgba(230, 43, 30, 0.16) 0%, rgba(8, 8, 8, 0) 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.team-hero-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.2em;
+  color: var(--red-primary);
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.eyebrow .dot {
+  width: 6px;
+  height: 6px;
+  background: var(--red-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--red-primary);
+}
+
+.team-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(56px, 8vw, 110px);
+  line-height: 0.92;
+  margin: 0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.team-hero h1 span {
+  color: var(--red-primary);
+  text-shadow: 0 0 25px rgba(230, 43, 30, 0.3);
+}
+
+/* ==========================================================================
+   STATS COUNTER BANNER (Nodes 1:5782 - 1:5789)
+   ========================================================================== */
+.stats-banner {
+  max-width: 1240px;
+  margin: 0 auto 80px;
+  padding: 0 24px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.stat-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 16px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  border-color: var(--border-red);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.stat-icon-wrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: var(--red-soft);
+  border: 1px solid rgba(230, 43, 30, 0.25);
+  display: grid;
+  place-items: center;
+  color: var(--red-primary);
+  flex-shrink: 0;
+}
+
+.stat-icon {
+  width: 24px;
+  height: 24px;
+}
+
+.stat-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat-num {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 1;
+  color: var(--text-white);
+}
+
+.stat-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   LEADERSHIP SECTION (Nodes 1:5849 & 1:5852)
+   ========================================================================== */
+.leadership-section {
+  max-width: 1280px;
+  margin: 0 auto 100px;
+  padding: 0 24px;
+  overflow: visible;
+}
+
+.licensee-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.licensee-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.licensee-card:hover {
+  border-color: var(--border-red);
+  box-shadow: 0 20px 40px rgba(230, 43, 30, 0.15);
+  transform: translateY(-4px);
+}
+
+.licensee-bg-accent {
+  position: absolute;
+  top: 0; right: 0;
+  width: 120px;
+  height: 120px;
+  background: linear-gradient(135deg, transparent 50%, rgba(230, 43, 30, 0.25) 50%);
+  pointer-events: none;
+}
+
+.licensee-portrait-box {
+  width: 160px;
+  height: 200px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 60%, rgba(230, 43, 30, 0.2), #0D0D0D);
+  flex-shrink: 0;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.licensee-portrait-box .member-portrait,
+.card-portrait-wrap .member-portrait {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  filter: grayscale(100%) contrast(110%);
+  transition: filter 0.45s cubic-bezier(0.2, 0.8, 0.2, 1),
+              transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+  will-change: filter, transform;
+}
+
+.licensee-card:hover .member-portrait,
+.member-card:hover .member-portrait {
+  filter: grayscale(0%) contrast(108%) brightness(1.05);
+  transform: scale(1.06);
+}
+
+.licensee-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.licensee-name {
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 32px;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.licensee-name span {
+  color: var(--red-primary);
+}
+
+.role-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid var(--red-primary);
+  background: rgba(230, 43, 30, 0.08);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text-white);
+  letter-spacing: 0.15em;
+}
+
+.pill-dot {
+  color: var(--red-primary);
+  font-size: 8px;
+}
+
+.social-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #181818;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: grid;
+  place-items: center;
+  color: var(--text-white);
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.social-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.social-icon.ig:hover {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  border-color: transparent;
+  color: #fff;
+}
+
+.social-icon.li:hover {
+  background: #0077b5;
+  border-color: transparent;
+  color: #fff;
+}
+
+.social-sep {
+  width: 1px;
+  height: 20px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* Core Leads / Seniors Grid */
+.core-leads-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 16px 8px 36px 8px;
+  margin: -16px -8px -20px -8px;
+  overflow: visible;
+}
+
+.core-leads-grid > .team-card-wrapper {
+  flex: 0 0 calc(25% - 18px);
+  max-width: 300px;
+  margin: 0;
+}
+
+/* ==========================================================================
+   PRE-RENDERED TEAM CARD IMAGES
+   Matches exact layout, shadows, glowing accents, and hotspot social links
+   ========================================================================== */
+.team-card-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 340 / 445;
+  border-radius: 20px;
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  cursor: pointer;
+  z-index: 1;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, filter;
+  outline: none;
+}
+
+.team-card-wrapper:focus-visible {
+  outline: 2px solid var(--red-primary);
+  outline-offset: 4px;
+}
+
+.team-card-wrapper:hover {
+  transform: translateY(-8px) scale(1.02);
+  filter: drop-shadow(0 14px 26px rgba(230, 43, 30, 0.45));
+  z-index: 20;
+}
+
+/* Media container for stacked card images */
+.team-card-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.team-card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+  border-radius: 20px;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: opacity;
+}
+
+/* Dual-variant crossfade state: default B&W to hover Color */
+.team-card-img-bw {
+  opacity: 1;
+  z-index: 1;
+}
+
+.team-card-img-clr {
+  opacity: 0;
+  z-index: 2;
+}
+
+.team-card-wrapper:hover .team-card-img-bw,
+.team-card-wrapper:focus-within .team-card-img-bw {
+  opacity: 0;
+}
+
+.team-card-wrapper:hover .team-card-img-clr,
+.team-card-wrapper:focus-within .team-card-img-clr {
+  opacity: 1;
+}
+
+/* Invisible overlay hitboxes positioned directly over the baked-in Instagram and LinkedIn icons */
+.team-card-social-links {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.card-social-hotspot {
+  position: absolute;
+  pointer-events: auto;
+  border-radius: 50%;
+  display: block;
+  cursor: pointer;
+  text-decoration: none;
+  background: transparent;
+  border: none;
+  outline: none;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Percentage-based coordinates mapped to Figma card icons */
+.card-social-hotspot.ig {
+  left: 34.5%;
+  top: 83.2%;
+  width: 10.2%;
+  height: 7.8%;
+}
+
+.card-social-hotspot.li {
+  left: 55.2%;
+  top: 83.2%;
+  width: 10.2%;
+  height: 7.8%;
+}
+
+.card-social-hotspot:hover {
+  transform: scale(1.18);
+  background-color: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.4);
+}
+
+.card-social-hotspot:focus-visible {
+  outline: 2px solid var(--red-bright, #e62b1e);
+  outline-offset: 2px;
+}
+
+/* Debug Mode: outlines social hotspots for precise alignment verification */
+.team-card-wrapper.debug-hotspots .card-social-hotspot,
+.debug-hotspots .card-social-hotspot {
+  outline: 2px dashed #00ff66 !important;
+  outline-offset: 0 !important;
+  background-color: rgba(0, 255, 102, 0.28) !important;
+}
+
+/* Standard Member Card */
+.member-card {
+  position: relative;
+  background: var(--bg-card);
+  border: 1px solid var(--border-dark);
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.member-card:hover {
+  border-color: var(--border-red);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+}
+
+.card-accent-top {
+  position: absolute;
+  top: 0; left: 0;
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, var(--red-primary) 0%, var(--red-primary) 30%, transparent 30%);
+  pointer-events: none;
+}
+
+.card-clock-pattern {
+  position: absolute;
+  top: 10px; right: 10px;
+  width: 80px;
+  height: 80px;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 8px 8px;
+  pointer-events: none;
+}
+
+.card-x-watermark {
+  position: absolute;
+  bottom: 20px; right: 10px;
+  font-family: var(--font-display);
+  font-size: 140px;
+  color: rgba(230, 43, 30, 0.035);
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.card-badge-icon {
+  position: absolute;
+  top: 16px; left: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--bg-card);
+  border: 1px solid var(--red-primary);
+  display: grid;
+  place-items: center;
+  color: var(--red-primary);
+  z-index: 2;
+}
+
+.card-badge-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.card-portrait-wrap {
+  width: 100%;
+  aspect-ratio: 1 / 1.1;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #141414;
+  margin-bottom: 18px;
+  position: relative;
+}
+
+.card-details {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: auto;
+  position: relative;
+  z-index: 1;
+}
+
+.member-name {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 22px;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.red-text {
+  color: var(--red-primary);
+}
+
+.dept-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  align-self: flex-start;
+  padding: 5px 12px;
+  border-radius: 16px;
+  border: 1px solid var(--red-primary);
+  background: rgba(230, 43, 30, 0.05);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-white);
+}
+
+.dept-badge svg {
+  width: 12px;
+  height: 12px;
+  color: var(--red-primary);
+}
+
+.card-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+/* ==========================================================================
+   SHASHANK IMAGE CARD (Web Dev Section)
+   ========================================================================== */
+.shashank-image-card {
+  position: relative;
+  width: 125%;
+  aspect-ratio: 340 / 445;
+  border: none;
+  background: transparent;
+  display: block;
+  cursor: pointer;
+}
+
+.shashank-img-full {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: top left;
+  pointer-events: none;
+  user-select: none;
+}
+
+.shashank-img-bw {
+  z-index: 1;
+  opacity: 1;
+}
+
+.shashank-img-clr {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.shashank-image-card:hover .shashank-img-clr {
+  opacity: 1;
+}
+
+/* Social Icons */
+.shashank-socials {
+  position: absolute;
+  bottom: 4%;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.shashank-social-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(14, 14, 14, 0.7);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.3s ease,
+              border-color 0.3s ease,
+              box-shadow 0.3s ease,
+              background 0.3s ease;
+}
+
+.shashank-social-btn img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.shashank-social-btn:hover {
+  transform: scale(1.18) translateY(-2px);
+  background: rgba(14, 14, 14, 0.9);
+}
+
+.shashank-social-btn.ig:hover {
+  border-color: #f24822;
+  box-shadow: 0 0 14px rgba(242, 72, 34, 0.5);
+}
+
+.shashank-social-btn.li:hover {
+  border-color: #0a66c2;
+  box-shadow: 0 0 14px rgba(10, 102, 194, 0.5);
+}
+
+.shashank-social-btn:hover img {
+  transform: scale(1.12);
+}
+
+.shashank-social-sep {
+  width: 1px;
+  height: 22px;
+  background: rgba(255,255,255,0.15);
+}
+
+/* ==========================================================================
+   DEPARTMENTS SECTION
+   ========================================================================== */
+.departments-section {
+  max-width: 1280px;
+  margin: 0 auto 120px;
+  padding: 0 24px;
+  overflow: visible;
+}
+
+.dept-main-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.dept-main-heading h2 {
+  font-family: var(--font-display);
+  font-size: clamp(40px, 6vw, 76px);
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.dept-main-heading h2 span {
+  color: var(--red-primary);
+}
+
+.department-group {
+  margin-bottom: 60px;
+  overflow: visible;
+}
+
+.dept-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 0 24px;
+}
+
+.dept-title-row .dept-title {
+  margin: 0;
+}
+
+.dept-title {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--red-primary);
+  margin: 0 0 24px;
+}
+
+.dept-carousel-nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dept-cards-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 24px;
+  padding: 16px 10px 36px 10px;
+  margin: -16px -10px -20px -10px;
+  overflow: visible;
+}
+
+.dept-cards-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.dept-cards-grid > .team-card-wrapper {
+  flex: 0 0 280px;
+  max-width: 280px;
+  width: 280px;
+  margin: 0;
+}
+
+.dept-carousel-wrapper {
+  position: relative;
+  overflow: visible;
+}
+
+.carousel-scroll {
+  display: flex;
+  flex-wrap: nowrap !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-behavior: smooth;
+  gap: 24px;
+  padding: 24px 20px 42px 20px;
+  margin: -24px -20px -30px -20px;
+  scrollbar-width: none;
+}
+.carousel-scroll::-webkit-scrollbar {
+  display: none;
+}
+.carousel-scroll .member-card,
+.carousel-scroll .team-card-wrapper {
+  flex: 0 0 280px;
+  max-width: 280px;
+  width: 280px;
+}
+
+.carousel-arrow {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #151515;
+  border: 1px solid rgba(230, 43, 30, 0.4);
+  color: var(--text-white);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.carousel-arrow:hover {
+  background: var(--red-primary);
+  border-color: var(--red-primary);
+  transform: scale(1.1);
+  box-shadow: 0 0 16px rgba(230, 43, 30, 0.6);
+}
+
+.carousel-arrow:active {
+  transform: scale(0.94);
+}
+
+.carousel-arrow svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ==========================================================================
+   RESPONSIVE LAYOUT
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .licensee-cards-grid {
+    grid-template-columns: 1fr;
+  }
+  .core-leads-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .dept-cards-grid {
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 24px 16px 36px 16px;
+    margin: -24px -16px -24px -16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-navbar {
+    padding: 0 20px;
+  }
+  .nav-links {
+    display: none;
+  }
+  .nav-burger {
+    display: flex;
+  }
+  .core-leads-grid {
+    grid-template-columns: 1fr;
+  }
+  .licensee-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .licensee-info {
+    align-items: center;
+  }
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+  .footer-bottom-bar {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}
+/* ==========================================================================
+   EXACT FIGMA REFERENCE CARD WITH VARIANT 3 BACKGROUND
+   Hover Animation:
+   - Person image: scales up and becomes vibrant full color
+   - Background (Variant3.png): scales down slightly and blurs
+   ========================================================================== */
+.figma-reference-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+  justify-content: center;
+  max-width: 1400px;
+  margin: 0 auto 50px;
+  padding: 0 16px;
+}
+
+@media (max-width: 1100px) {
+  .figma-reference-grid {
+    grid-template-columns: minmax(0, 658px);
+  }
+}
+
+.figma-reference-card {
+  position: relative;
+  width: 100%;
+  max-width: 658px;
+  aspect-ratio: 658 / 378;
+  border-radius: 28px;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  overflow: visible;
+  isolation: isolate;
+  display: block;
+  padding: 0;
+  margin: 0 auto;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.figma-reference-card:hover,
+.figma-reference-card:focus-within {
+  transform: translateY(-4px);
+}
+
+/* --------------------------------------------------------------------------
+   Background Layer (Dual: B&W card default -> Clean Licensee BG on hover)
+   Scales down (0.96) and becomes blurred (4px) on card hover
+   -------------------------------------------------------------------------- */
+.figma-card-bg-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  transform: scale(1);
+  filter: blur(0px);
+  transform-origin: center bottom;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, filter;
+}
+
+.figma-card-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  display: block;
+  border-radius: 24px;
+  pointer-events: none;
+  transition: opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: opacity;
+}
+
+.figma-card-bg-bw {
+  opacity: 1;
+  z-index: 1;
+}
+
+.figma-card-bg-clean {
+  opacity: 0;
+  z-index: 2;
+}
+
+.figma-reference-card:hover .figma-card-bg-layer,
+.figma-reference-card:focus-within .figma-card-bg-layer {
+  transform: scale(0.96);
+  filter: blur(4px);
+}
+
+.figma-reference-card:hover .figma-card-bg-bw,
+.figma-reference-card:focus-within .figma-card-bg-bw {
+  opacity: 0;
+}
+
+.figma-reference-card:hover .figma-card-bg-clean,
+.figma-reference-card:focus-within .figma-card-bg-clean {
+  opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Foreground Person Portrait Layer
+   - Sits cleanly right above the white inner border line (bottom: 4.4%).
+   - On Hover: Expands upward and outward from the base, keeping its base
+     strictly planted on the white line.
+   -------------------------------------------------------------------------- */
+.figma-card-portrait {
+  position: absolute;
+  z-index: 5;
+  left: 2%;
+  bottom: 4.4%;
+  width: 53%;
+  height: 94%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.figma-portrait-img {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left bottom;
+  transform: scale(1);
+  transform-origin: left bottom;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1),
+              filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity, filter;
+}
+
+.figma-portrait-bw {
+  opacity: 1;
+  z-index: 1;
+  filter: contrast(110%) brightness(0.98);
+}
+
+.figma-portrait-clr {
+  opacity: 0;
+  z-index: 2;
+  filter: contrast(105%) brightness(1.05) drop-shadow(0 16px 32px rgba(235, 0, 40, 0.45));
+}
+
+.figma-reference-card:hover .figma-portrait-img,
+.figma-reference-card:focus-within .figma-portrait-img {
+  transform: scale(1.12);
+}
+
+.figma-reference-card:hover .figma-portrait-bw,
+.figma-reference-card:focus-within .figma-portrait-bw {
+  opacity: 0;
+}
+
+.figma-reference-card:hover .figma-portrait-clr,
+.figma-reference-card:focus-within .figma-portrait-clr {
+  opacity: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Foreground Person Name Layer
+   Pops forward with 3D depth and subtle glow on card hover
+   -------------------------------------------------------------------------- */
+.figma-card-name {
+  position: absolute;
+  z-index: 7;
+  left: 48.7%;
+  top: 28.1%;
+  pointer-events: none;
+  overflow: visible;
+  opacity: 0;
+  transform: scale(1) translateZ(0);
+  transform-origin: left center;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1),
+              filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity, filter;
+}
+
+.figma-card-name.gnana-name {
+  width: 47.4%;
+}
+
+.figma-card-name.ayan-name {
+  width: 32.5%;
+}
+
+.figma-name-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  pointer-events: none;
+}
+
+.figma-reference-card:hover .figma-card-name,
+.figma-reference-card:focus-within .figma-card-name {
+  opacity: 1;
+  transform: scale(1.1) translateY(-3px);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.8)) drop-shadow(0 0 14px rgba(255, 255, 255, 0.5));
+}
+
+/* --------------------------------------------------------------------------
+   Interactive Social Links Overlay
+   Pops out on hover synchronized with the name and portrait overlays
+   -------------------------------------------------------------------------- */
+.figma-socials-group {
+  position: absolute;
+  left: 48.5%;
+  top: 64.5%;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  opacity: 0;
+  transform: scale(1) translateY(0);
+  transform-origin: left center;
+  pointer-events: none;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.45s cubic-bezier(0.25, 1, 0.5, 1),
+              filter 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity, filter;
+}
+
+.figma-social-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: 1px solid #2a2a2a;
+  background: #0e0e0e;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  cursor: pointer;
+  transform: scale(1);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.35s ease,
+              background 0.35s ease,
+              box-shadow 0.35s ease;
+}
+
+.figma-reference-card:hover .figma-socials-group,
+.figma-reference-card:focus-within .figma-socials-group {
+  opacity: 1;
+  pointer-events: auto;
+  transform: scale(1.1) translateY(-3px);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.8));
+}
+
+.figma-reference-card:hover .figma-social-btn {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.figma-social-btn:hover {
+  transform: scale(1.22) translateY(-3px) !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+}
+
+.figma-social-btn.ig:hover {
+  border-color: #f24822;
+  box-shadow: 0 0 18px rgba(242, 72, 34, 0.55);
+}
+
+.figma-social-btn.li:hover {
+  border-color: #0a66c2;
+  box-shadow: 0 0 18px rgba(10, 102, 194, 0.55);
+}
+
+.social-svg-icon {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.figma-social-btn:hover .social-svg-icon {
+  transform: scale(1.15);
+}
+
+/* Responsive Adaptations */
+@media (max-width: 768px) {
+  .figma-reference-grid {
+    grid-template-columns: minmax(0, 100%);
+  }
+  .figma-socials-group {
+    gap: 10px;
+  }
+  .figma-social-btn {
+    width: 38px;
+    height: 38px;
+  }
+  .social-svg-icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+@media (max-width: 480px) {
+  .figma-social-btn {
+    width: 32px;
+    height: 32px;
+  }
+  .social-svg-icon {
+    width: 18px;
+    height: 18px;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .figma-card-bg-layer,
+  .figma-portrait-img,
+  .figma-social-btn {
+    transition: none;
+  }
+  .figma-reference-card:hover .figma-portrait-img {
+    transform: none;
+  }
+  .figma-reference-card:hover .figma-card-bg-layer {
+    transform: none;
+    filter: none;
+  }
+}

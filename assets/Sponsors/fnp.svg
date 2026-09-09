@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 70" fill="none">
+  <!-- Ferns N Petals Brand Logo -->
+  <g transform="translate(10, 10)">
+    <!-- Stylized petal rosette in gold & emerald -->
+    <circle cx="25" cy="25" r="23" fill="none" stroke="#D4AF37" stroke-width="1.8"/>
+    <path d="M25 7 C18 16 18 24 25 25 C32 24 32 16 25 7 Z" fill="#2ECC71"/>
+    <path d="M25 43 C18 34 18 26 25 25 C32 26 32 34 25 43 Z" fill="#27AE60"/>
+    <path d="M7 25 C16 18 24 18 25 25 C24 32 16 32 7 25 Z" fill="#2ECC71"/>
+    <path d="M43 25 C34 18 26 18 25 25 C26 32 34 32 43 25 Z" fill="#27AE60"/>
+    <circle cx="25" cy="25" r="4.5" fill="#D4AF37"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="68" y="38" font-family="'Playfair Display', 'Times New Roman', serif" font-size="28" font-weight="700" fill="#FFFFFF" letter-spacing="0.04em">fnp</text>
+  <text x="69" y="54" font-family="'Inter', sans-serif" font-size="10.5" font-weight="600" fill="#D4AF37" letter-spacing="0.14em">FERNS N PETALS</text>
+</svg>

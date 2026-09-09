@@ -20,20 +20,19 @@
 <body>
 
 <nav class="navbar">
-  <a href="#" class="logo"><img src="assets/tedx-iet-lucknow-logo.png" alt="TEDxIETLucknow" class="logo-img"></a>
+  <a href="index.html" class="logo" aria-label="TEDxIET Lucknow Home">
+    <img src="assets/TEDxIET Lucknow.svg" alt="TEDxIET Lucknow" class="logo-img">
+    <span class="logo-sub"><span class="sub-x">x</span> = independently organised TED event</span>
+  </a>
   <ul class="nav-links">
-    <li><a href="#" class="active">Home</a></li>
-    <li><a href="#">About</a></li>
-    <li><a href="#speakers">Speakers</a></li>
-    <li><a href="#timeline">Timeline</a></li>
-    <li><a href="#venue">Venue</a></li>
-    <li><a href="#">Team</a></li>
-    <li><a href="#">Gallery</a></li>
-    <li><a href="#sponsors">Sponsors</a></li>
-    <li><a href="#">Contact</a></li>
+    <li><a href="speakers.html">Speakers</a></li>
+    <li><a href="team.html">Team</a></li>
+    <li><a href="#timeline">Schedule</a></li>
+    <li><a href="sponsors.html">Sponsors</a></li>
   </ul>
-  <a href="#" class="btn btn-solid nav-cta">Get Updates ↗</a>
-  <button class="nav-burger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  <button class="nav-burger" type="button" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
 </nav>
 
 <section class="hero">
@@ -83,8 +82,8 @@
     </div>
 
     <div class="hero-cta">
-      <a href="#" class="btn btn-solid">Explore More ↗</a>
-      <a href="#" class="btn btn-outline">Watch Past Talks ▶</a>
+      <a href="#about" class="btn btn-solid">Explore More ↗</a>
+      <a href="https://www.youtube.com/@TEDx" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Watch Past Talks ▶</a>
     </div>
   </div>
 
@@ -157,7 +156,7 @@
       <p class="theme-desc">Kaalchakra represents the cycle of time, change and community. It reminds us that every moment holds the power to create impact and inspire the future.</p>
       <p class="theme-desc">Under this central theme, TEDxIET Lucknow 2026 brings together cross-disciplinary perspectives. We explore how technology, design, and humanity intersect to write the chapters of tomorrow.</p>
 
-      <a href="#" class="btn btn-solid theme-cta">Know More ↗</a>
+      <a href="speakers.html" class="btn btn-solid theme-cta">Know More ↗</a>
     </div>
 
     <div class="theme-visual">
@@ -189,12 +188,35 @@
     <p class="speakers-sub">Explore the pioneers and change-makers set to take the TEDxIET Lucknow stage.</p>
   </div>
 
+  <!-- ================= REVEALING SOON TEASER ================= -->
+  <div class="homepage-reveal-teaser">
+    <div class="teaser-badge">
+      <span class="teaser-badge-dot"></span>
+      <span class="teaser-badge-text">Announcing Soon</span>
+    </div>
+    <h3 class="teaser-headline">VOICES OF TOMORROW ARE GATHERING</h3>
+    <p class="teaser-desc">
+      We are curating an inspiring roster of leaders, storytellers, and innovators under the central theme of <strong>Kaalchakra</strong>. The full speaker lineup drops soon.
+    </p>
+    <div class="teaser-actions">
+      <a href="speakers.html" class="btn-teaser-solid">
+        <span>Explore Speaker Stage</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="#footer-newsletter-form" class="btn-teaser-outline">
+        <span>Get Announcement Alert</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       RETAINED SPEAKER CARDS GRID (UNCOMMENT TO REVERT INSTANTLY UPON LAUNCH)
+       ========================================================================= -->
+  <!--
   <div class="speakers-grid">
 
-    <!-- 1 -->
     <div class="speaker-card" style="--i:0">
       <div class="speaker-photo">
-        <!-- swap in a real photo when ready: <img src="assets/speaker-john.jpg" alt="Dr. John Smith"> -->
         <span class="speaker-initials">JS</span>
         <div class="speaker-topic">
           <span class="speaker-topic-label">Talk Topic</span>
@@ -205,11 +227,10 @@
         <h3 class="speaker-name">Dr. John Smith</h3>
         <p class="speaker-role">AI &amp; Cognitive Scientist</p>
         <p class="speaker-bio">Leads neural interface research, probing the boundary between artificial general intelligence and human cognition.</p>
-        <a href="#" class="speaker-link">View Profile →</a>
+        <a href="speakers.html" class="speaker-link">View Profile →</a>
       </div>
     </div>
 
-    <!-- 2 -->
     <div class="speaker-card" style="--i:1">
       <div class="speaker-photo">
         <span class="speaker-initials">ER</span>
@@ -222,11 +243,10 @@
         <h3 class="speaker-name">Elena Rostova</h3>
         <p class="speaker-role">Quantum Computing Lead</p>
         <p class="speaker-bio">Designs fault-tolerant quantum hardware, chasing computational speedups that could redefine molecular modeling.</p>
-        <a href="#" class="speaker-link">View Profile →</a>
+        <a href="speakers.html" class="speaker-link">View Profile →</a>
       </div>
     </div>
 
-    <!-- 3 -->
     <div class="speaker-card" style="--i:2">
       <div class="speaker-photo">
         <span class="speaker-initials">MV</span>
@@ -239,14 +259,15 @@
         <h3 class="speaker-name">Marcus Vance</h3>
         <p class="speaker-role">Climate Tech Futurist</p>
         <p class="speaker-bio">Builds atmospheric carbon capture systems and advises global consortia on rapid-deploy carbon sinks.</p>
-        <a href="#" class="speaker-link">View Profile →</a>
+        <a href="speakers.html" class="speaker-link">View Profile →</a>
       </div>
     </div>
 
   </div>
+  -->
 
   <div class="speakers-footer">
-    <a href="#speakers" class="btn btn-outline">View All Speakers</a>
+    <a href="speakers.html" class="btn btn-outline">View Speaker Hub</a>
   </div>
 </section>
 
@@ -412,102 +433,219 @@
     <div class="sponsors-track">
 
       <ul class="sponsors-list" role="list">
+        <!-- 1. SBI -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13a3 3 0 0 0 0 6v6a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2v-6a3 3 0 0 0 0-6v-6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2z"></path><line x1="20" y1="10" x2="20" y2="30" stroke-dasharray="2 4"></line></svg></span>
-          <span class="sponsor-name">BookMyShow</span>
-          <span class="sponsor-type">Experience Partner</span>
+          <a href="https://sbi.co.in" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="State Bank of India — Experience Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/sbi.svg" alt="State Bank of India" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">State Bank of India</span>
+            <span class="sponsor-type">Experience Partner</span>
+          </a>
         </li>
+        <!-- 2. Spotify -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="26" height="22" rx="2"></rect><line x1="12" y1="15" x2="28" y2="15"></line><line x1="12" y1="20" x2="28" y2="20"></line><line x1="12" y1="25" x2="22" y2="25"></line></svg></span>
-          <span class="sponsor-name">The Hindu</span>
-          <span class="sponsor-type">Media Partner</span>
+          <a href="https://spotify.com" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Spotify — Media Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/spotify-full.svg" alt="Spotify" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Spotify</span>
+            <span class="sponsor-type">Media Partner</span>
+          </a>
         </li>
+        <!-- 3. GeeksforGeeks -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="4"></circle><circle cx="28" cy="20" r="4"></circle><circle cx="20" cy="28" r="4"></circle><circle cx="12" cy="20" r="4"></circle><circle cx="20" cy="20" r="3" fill="currentColor" stroke="none"></circle></svg></span>
-          <span class="sponsor-name">Ferns N Petals</span>
-          <span class="sponsor-type">Gifting Partner</span>
+          <a href="https://geeksforgeeks.org" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="GeeksforGeeks — Education Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/gfg-bright.svg" alt="GeeksforGeeks" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">GeeksforGeeks</span>
+            <span class="sponsor-type">Education Partner</span>
+          </a>
         </li>
+        <!-- 4. MakeMyTrip -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 12c-10 0-16 6-16 16 10 0 16-6 16-16z"></path><path d="M12 28c6-6 10-10 16-16"></path></svg></span>
-          <span class="sponsor-name">Lemon Tree Hotels</span>
-          <span class="sponsor-type">Accommodation Partner</span>
+          <a href="https://makemytrip.com" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="MakeMyTrip — Travel Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/makemytrip-white.svg" alt="MakeMyTrip" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">MakeMyTrip</span>
+            <span class="sponsor-type">Travel Partner</span>
+          </a>
         </li>
+        <!-- 5. Google Cloud -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-7 8 7 8"></path><path d="M25 12l7 8-7 8"></path></svg></span>
-          <span class="sponsor-name">GeeksforGeeks</span>
-          <span class="sponsor-type">Education Partner</span>
+          <a href="https://cloud.google.com" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Google Cloud — Technology Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/googlecloud-brand.svg" alt="Google Cloud" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Google Cloud</span>
+            <span class="sponsor-type">Technology Partner</span>
+          </a>
         </li>
+        <!-- 6. Starbucks -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="12" height="12" rx="2"></rect><line x1="20" y1="8" x2="20" y2="14"></line><line x1="20" y1="26" x2="20" y2="32"></line><line x1="8" y1="20" x2="14" y2="20"></line><line x1="26" y1="20" x2="32" y2="20"></line></svg></span>
-          <span class="sponsor-name">Microsoft</span>
-          <span class="sponsor-type">Technology Partner</span>
+          <a href="https://starbucks.in" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Starbucks — Refreshment Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/starbucks.svg" alt="Starbucks" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Starbucks</span>
+            <span class="sponsor-type">Refreshment Partner</span>
+          </a>
         </li>
+        <!-- 7. Ferns N Petals -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8c6 8 9 12.5 9 16.5A9 9 0 1 1 11 24.5C11 20.5 14 16 20 8z"></path></svg></span>
-          <span class="sponsor-name">Bisleri</span>
-          <span class="sponsor-type">Refreshment Partner</span>
+          <a href="https://fnp.com" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Ferns N Petals — Gifting Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/fnp.svg" alt="Ferns N Petals" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Ferns N Petals</span>
+            <span class="sponsor-type">Gifting Partner</span>
+          </a>
         </li>
+        <!-- 8. Taj Hotels -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l28-11-9 28-5-10-10-4z"></path><path d="M25 9L15 24"></path></svg></span>
-          <span class="sponsor-name">MakeMyTrip</span>
-          <span class="sponsor-type">Travel Partner</span>
+          <a href="https://tajhotels.com" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Taj Hotels — Accommodation Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/taj.png" alt="Taj Hotels" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Taj Hotels</span>
+            <span class="sponsor-type">Accommodation Partner</span>
+          </a>
         </li>
+        <!-- 9. Printo -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="15" width="20" height="10" rx="1.5"></rect><path d="M13 15v-5h14v5"></path><rect x="14" y="24" width="12" height="8"></rect></svg></span>
-          <span class="sponsor-name">Printo</span>
-          <span class="sponsor-type">Printing Partner</span>
+          <a href="https://printo.in" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Printo — Printing Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/printo.svg" alt="Printo" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Printo</span>
+            <span class="sponsor-type">Printing Partner</span>
+          </a>
+        </li>
+        <!-- 10. Zomato -->
+        <li class="sponsor-item">
+          <a href="https://zomato.com" target="_blank" rel="noopener noreferrer" class="sponsor-link" aria-label="Zomato — Hospitality Partner">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/zomato.png" alt="Zomato" class="sponsor-logo" loading="lazy">
+            </div>
+            <span class="sponsor-name">Zomato</span>
+            <span class="sponsor-type">Hospitality Partner</span>
+          </a>
         </li>
       </ul>
 
       <ul class="sponsors-list" role="list" aria-hidden="true">
+        <!-- 1. SBI -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 13a3 3 0 0 0 0 6v6a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2v-6a3 3 0 0 0 0-6v-6a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2z"></path><line x1="20" y1="10" x2="20" y2="30" stroke-dasharray="2 4"></line></svg></span>
-          <span class="sponsor-name">BookMyShow</span>
-          <span class="sponsor-type">Experience Partner</span>
+          <a href="https://sbi.co.in" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/sbi.svg" alt="State Bank of India" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">State Bank of India</span>
+            <span class="sponsor-type">Experience Partner</span>
+          </a>
         </li>
+        <!-- 2. Spotify -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="9" width="26" height="22" rx="2"></rect><line x1="12" y1="15" x2="28" y2="15"></line><line x1="12" y1="20" x2="28" y2="20"></line><line x1="12" y1="25" x2="22" y2="25"></line></svg></span>
-          <span class="sponsor-name">The Hindu</span>
-          <span class="sponsor-type">Media Partner</span>
+          <a href="https://spotify.com" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/spotify-full.svg" alt="Spotify" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Spotify</span>
+            <span class="sponsor-type">Media Partner</span>
+          </a>
         </li>
+        <!-- 3. GeeksforGeeks -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="12" r="4"></circle><circle cx="28" cy="20" r="4"></circle><circle cx="20" cy="28" r="4"></circle><circle cx="12" cy="20" r="4"></circle><circle cx="20" cy="20" r="3" fill="currentColor" stroke="none"></circle></svg></span>
-          <span class="sponsor-name">Ferns N Petals</span>
-          <span class="sponsor-type">Gifting Partner</span>
+          <a href="https://geeksforgeeks.org" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/gfg-bright.svg" alt="GeeksforGeeks" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">GeeksforGeeks</span>
+            <span class="sponsor-type">Education Partner</span>
+          </a>
         </li>
+        <!-- 4. MakeMyTrip -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M28 12c-10 0-16 6-16 16 10 0 16-6 16-16z"></path><path d="M12 28c6-6 10-10 16-16"></path></svg></span>
-          <span class="sponsor-name">Lemon Tree Hotels</span>
-          <span class="sponsor-type">Accommodation Partner</span>
+          <a href="https://makemytrip.com" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/makemytrip-white.svg" alt="MakeMyTrip" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">MakeMyTrip</span>
+            <span class="sponsor-type">Travel Partner</span>
+          </a>
         </li>
+        <!-- 5. Google Cloud -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12l-7 8 7 8"></path><path d="M25 12l7 8-7 8"></path></svg></span>
-          <span class="sponsor-name">GeeksforGeeks</span>
-          <span class="sponsor-type">Education Partner</span>
+          <a href="https://cloud.google.com" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/googlecloud-brand.svg" alt="Google Cloud" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Google Cloud</span>
+            <span class="sponsor-type">Technology Partner</span>
+          </a>
         </li>
+        <!-- 6. Starbucks -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="14" width="12" height="12" rx="2"></rect><line x1="20" y1="8" x2="20" y2="14"></line><line x1="20" y1="26" x2="20" y2="32"></line><line x1="8" y1="20" x2="14" y2="20"></line><line x1="26" y1="20" x2="32" y2="20"></line></svg></span>
-          <span class="sponsor-name">Microsoft</span>
-          <span class="sponsor-type">Technology Partner</span>
+          <a href="https://starbucks.in" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/starbucks.svg" alt="Starbucks" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Starbucks</span>
+            <span class="sponsor-type">Refreshment Partner</span>
+          </a>
         </li>
+        <!-- 7. Ferns N Petals -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 8c6 8 9 12.5 9 16.5A9 9 0 1 1 11 24.5C11 20.5 14 16 20 8z"></path></svg></span>
-          <span class="sponsor-name">Bisleri</span>
-          <span class="sponsor-type">Refreshment Partner</span>
+          <a href="https://fnp.com" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/fnp.svg" alt="Ferns N Petals" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Ferns N Petals</span>
+            <span class="sponsor-type">Gifting Partner</span>
+          </a>
         </li>
+        <!-- 8. Taj Hotels -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20l28-11-9 28-5-10-10-4z"></path><path d="M25 9L15 24"></path></svg></span>
-          <span class="sponsor-name">MakeMyTrip</span>
-          <span class="sponsor-type">Travel Partner</span>
+          <a href="https://tajhotels.com" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/taj.png" alt="Taj Hotels" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Taj Hotels</span>
+            <span class="sponsor-type">Accommodation Partner</span>
+          </a>
         </li>
+        <!-- 9. Printo -->
         <li class="sponsor-item">
-          <span class="sponsor-mark"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="15" width="20" height="10" rx="1.5"></rect><path d="M13 15v-5h14v5"></path><rect x="14" y="24" width="12" height="8"></rect></svg></span>
-          <span class="sponsor-name">Printo</span>
-          <span class="sponsor-type">Printing Partner</span>
+          <a href="https://printo.in" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/printo.svg" alt="Printo" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Printo</span>
+            <span class="sponsor-type">Printing Partner</span>
+          </a>
+        </li>
+        <!-- 10. Zomato -->
+        <li class="sponsor-item">
+          <a href="https://zomato.com" tabindex="-1" class="sponsor-link">
+            <div class="sponsor-logo-box">
+              <img src="assets/Sponsors/zomato.png" alt="Zomato" class="sponsor-logo">
+            </div>
+            <span class="sponsor-name">Zomato</span>
+            <span class="sponsor-type">Hospitality Partner</span>
+          </a>
         </li>
       </ul>
 
     </div>
+  </div>
+
+  <div style="text-align: center; margin-top: 48px; position: relative; z-index: 3;">
+    <a href="sponsors.html" style="display: inline-flex; align-items: center; gap: 10px; text-decoration: none; padding: 13px 32px; border-radius: 999px; font-family: var(--font-mono, monospace); font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; background: var(--red); color: #fff; font-weight: 600; box-shadow: 0 4px 20px rgba(230, 43, 30, 0.4); transition: transform 0.2s ease;">
+      <span>Explore All Partner Categories &amp; Tiers</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+    </a>
   </div>
 </section>
 
@@ -578,10 +716,11 @@
       <h4 class="footer-heading">Quick Links</h4>
       <ul class="footer-links">
         <li><a href="#about">About TEDx</a></li>
-        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="speakers.html">Speakers</a></li>
+        <li><a href="team.html">Team</a></li>
         <li><a href="#timeline">Schedule</a></li>
         <li><a href="#venue">Venue</a></li>
-        <li><a href="#sponsors">Sponsors</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
         <li><a href="#faq">FAQs</a></li>
       </ul>
     </div>
@@ -624,9 +763,9 @@
   <div class="footer-bottom">
     <div>&copy; <span id="footer-year">2026</span> TEDxIET Lucknow. All rights reserved.</div>
     <div class="footer-legal">
-      <a href="#">Privacy Policy</a>
+      <a href="https://www.ted.com/about/our-organization/our-policies-terms/ted-privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
       <span>|</span>
-      <a href="#">Terms &amp; Conditions</a>
+      <a href="https://www.ted.com/about/our-organization/our-policies-terms" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a>
     </div>
     <div class="footer-license">This independent TEDx event is operated under license from TED.</div>
   </div>
@@ -640,6 +779,7 @@
 <script src="js/speakers.js"></script>
 <script src="js/venue.js"></script>
 <script src="js/sponsors.js"></script>
+<script src="js/navbar.js"></script>
 <script src="js/footer.js"></script>
 </body>
 </html>

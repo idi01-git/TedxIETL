@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="20" fill="#141414"/>
+  <circle cx="120" cy="95" r="54" fill="#E62B1E" fill-opacity="0.12" stroke="#E62B1E" stroke-width="2.5"/>
+  <!-- Graduation Cap / Book Icon -->
+  <path d="M120 72l38 18-38 18-38-18 38-18z" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" fill="none"/>
+  <path d="M92 98v22c0 14 12 24 28 24s28-10 28-24V98" stroke="#E62B1E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M158 90v26" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="158" cy="118" r="3.5" fill="#E62B1E"/>
+  <text x="120" y="174" text-anchor="middle" font-family="'Bebas Neue', 'Sora', sans-serif" font-size="26" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">EDUNEXUS</text>
+  <text x="120" y="196" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#E62B1E">EDUCATION PARTNER</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" fill="none">
+  <!-- Coffee Cup / Brew icon -->
+  <g transform="translate(20, 15)">
+    <circle cx="35" cy="35" r="32" fill="#E62B1E" fill-opacity="0.12" stroke="#E62B1E" stroke-width="2"/>
+    <path d="M22 28h22c0 8-4 16-11 16s-11-8-11-16z" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M44 32h5a3 3 0 0 1 3 3v2a3 3 0 0 1-3 3h-5" stroke="#E62B1E" stroke-width="2" stroke-linecap="round"/>
+    <path d="M19 48h28" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M28 20c0-3 3-4 3-6m6 6c0-3 3-4 3-6" stroke="#E62B1E" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <text x="100" y="44" font-family="'Bebas Neue', 'Sora', sans-serif" font-size="28" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">ROAST &amp; CO.</text>
+  <text x="101" y="66" font-family="'Inter', sans-serif" font-size="12" font-weight="600" letter-spacing="2.5" fill="#E62B1E">BEVERAGE &amp; CAFÉ PARTNER</text>
+</svg>

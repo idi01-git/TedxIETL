@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 70" fill="none">
+  <!-- Printo dynamic geometric modern logo -->
+  <g transform="translate(10, 8)">
+    <!-- Cyan, Magenta, Yellow, Black modern print CMYK squares symbol -->
+    <rect x="0" y="4" width="22" height="22" rx="4" fill="#00AEEF" />
+    <rect x="25" y="4" width="22" height="22" rx="4" fill="#EC008C" />
+    <rect x="0" y="29" width="22" height="22" rx="4" fill="#FFF200" />
+    <rect x="25" y="29" width="22" height="22" rx="4" fill="#E62B1E" />
+  </g>
+  <!-- Printo Brand Wordmark -->
+  <text x="68" y="46" font-family="'Sora', 'Inter', sans-serif" font-size="34" font-weight="800" fill="#FFFFFF" letter-spacing="-0.02em">printo</text>
+  <circle cx="188" cy="20" r="4.5" fill="#EC008C" />
+</svg>

@@ -1,0 +1,41 @@
+<svg width="207" height="245" viewBox="0 0 207 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Polygon 5: Red stepped corner block -->
+  <path d="M40 245 L150 135 L207 135 L207 245 Z" fill="#EB0028"/>
+  <path d="M120 245 L207 158 L207 245 Z" fill="#D00022"/>
+  
+  <!-- Dot Grid Squares (4 blocks of 5x5 dots) -->
+  <g fill="#FFFFFF" opacity="0.95">
+    <!-- Grid 1 -->
+    <g transform="translate(132, 103)">
+      <circle cx="1" cy="1" r="1"/><circle cx="5" cy="1" r="1"/><circle cx="9" cy="1" r="1"/><circle cx="13" cy="1" r="1"/><circle cx="17" cy="1" r="1"/>
+      <circle cx="1" cy="5" r="1"/><circle cx="5" cy="5" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="13" cy="5" r="1"/><circle cx="17" cy="5" r="1"/>
+      <circle cx="1" cy="9" r="1"/><circle cx="5" cy="9" r="1"/><circle cx="9" cy="9" r="1"/><circle cx="13" cy="9" r="1"/><circle cx="17" cy="9" r="1"/>
+      <circle cx="1" cy="13" r="1"/><circle cx="5" cy="13" r="1"/><circle cx="9" cy="13" r="1"/><circle cx="13" cy="13" r="1"/><circle cx="17" cy="13" r="1"/>
+      <circle cx="1" cy="17" r="1"/><circle cx="5" cy="17" r="1"/><circle cx="9" cy="17" r="1"/><circle cx="13" cy="17" r="1"/><circle cx="17" cy="17" r="1"/>
+    </g>
+    <!-- Grid 2 -->
+    <g transform="translate(112, 103)">
+      <circle cx="1" cy="1" r="1"/><circle cx="5" cy="1" r="1"/><circle cx="9" cy="1" r="1"/><circle cx="13" cy="1" r="1"/><circle cx="17" cy="1" r="1"/>
+      <circle cx="1" cy="5" r="1"/><circle cx="5" cy="5" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="13" cy="5" r="1"/><circle cx="17" cy="5" r="1"/>
+      <circle cx="1" cy="9" r="1"/><circle cx="5" cy="9" r="1"/><circle cx="9" cy="9" r="1"/><circle cx="13" cy="9" r="1"/><circle cx="17" cy="9" r="1"/>
+      <circle cx="1" cy="13" r="1"/><circle cx="5" cy="13" r="1"/><circle cx="9" cy="13" r="1"/><circle cx="13" cy="13" r="1"/><circle cx="17" cy="13" r="1"/>
+      <circle cx="1" cy="17" r="1"/><circle cx="5" cy="17" r="1"/><circle cx="9" cy="17" r="1"/><circle cx="13" cy="17" r="1"/><circle cx="17" cy="17" r="1"/>
+    </g>
+    <!-- Grid 3 -->
+    <g transform="translate(112, 123)">
+      <circle cx="1" cy="1" r="1"/><circle cx="5" cy="1" r="1"/><circle cx="9" cy="1" r="1"/><circle cx="13" cy="1" r="1"/><circle cx="17" cy="1" r="1"/>
+      <circle cx="1" cy="5" r="1"/><circle cx="5" cy="5" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="13" cy="5" r="1"/><circle cx="17" cy="5" r="1"/>
+      <circle cx="1" cy="9" r="1"/><circle cx="5" cy="9" r="1"/><circle cx="9" cy="9" r="1"/><circle cx="13" cy="9" r="1"/><circle cx="17" cy="9" r="1"/>
+      <circle cx="1" cy="13" r="1"/><circle cx="5" cy="13" r="1"/><circle cx="9" cy="13" r="1"/><circle cx="13" cy="13" r="1"/><circle cx="17" cy="13" r="1"/>
+      <circle cx="1" cy="17" r="1"/><circle cx="5" cy="17" r="1"/><circle cx="9" cy="17" r="1"/><circle cx="13" cy="17" r="1"/><circle cx="17" cy="17" r="1"/>
+    </g>
+    <!-- Grid 4 -->
+    <g transform="translate(132, 123)">
+      <circle cx="1" cy="1" r="1"/><circle cx="5" cy="1" r="1"/><circle cx="9" cy="1" r="1"/><circle cx="13" cy="1" r="1"/><circle cx="17" cy="1" r="1"/>
+      <circle cx="1" cy="5" r="1"/><circle cx="5" cy="5" r="1"/><circle cx="9" cy="5" r="1"/><circle cx="13" cy="5" r="1"/><circle cx="17" cy="5" r="1"/>
+      <circle cx="1" cy="9" r="1"/><circle cx="5" cy="9" r="1"/><circle cx="9" cy="9" r="1"/><circle cx="13" cy="9" r="1"/><circle cx="17" cy="9" r="1"/>
+      <circle cx="1" cy="13" r="1"/><circle cx="5" cy="13" r="1"/><circle cx="9" cy="13" r="1"/><circle cx="13" cy="13" r="1"/><circle cx="17" cy="13" r="1"/>
+      <circle cx="1" cy="17" r="1"/><circle cx="5" cy="17" r="1"/><circle cx="9" cy="17" r="1"/><circle cx="13" cy="17" r="1"/><circle cx="17" cy="17" r="1"/>
+    </g>
+  </g>
+</svg>

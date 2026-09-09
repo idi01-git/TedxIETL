@@ -1,0 +1,722 @@
+/* ==========================================================================
+   TEDxIET Lucknow — SPONSORS & PARTNERS PAGE
+   Design System Matching Figma Specification:
+   1. Hero: "IDEAS THRIVE TOGETHER" + Big 3D Glowing Red X background
+   2. "BRANDS THAT BELIEVE": 10 Partner Categories in 5x2 grid of dark cards
+   3. "WHY PARTNER WITH TEDxIETLUCKNOW?": 4 Pillar Cards (Engage, Visibility, Impact, Network) + CTA
+   4. CTA Banner: "LET'S BUILD SOMETHING EXTRAORDINARY TOGETHER" with bottom wave.png
+   ========================================================================== */
+
+:root {
+  --bg-dark: #000000;
+  --bg-card: #0C0C0C;
+  --bg-card-hover: #141414;
+  
+  --border-card: rgba(255, 255, 255, 0.08);
+  --border-red: rgba(235, 0, 40, 0.4);
+  --border-red-glow: #EB0028;
+  
+  --red-primary: #EB0028;
+  --red-hover: #ff1a3b;
+  --red-soft: rgba(235, 0, 40, 0.15);
+  --red-glow: rgba(235, 0, 40, 0.28);
+  
+  --text-white: #FFFFFF;
+  --text-muted: #8E8E93;
+  --text-faint: #555555;
+  
+  --font-sora: 'Sora', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+html {
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body.sponsors-page-body {
+  background-color: var(--bg-dark);
+  color: var(--text-white);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   1. HERO SECTION ("IDEAS THRIVE TOGETHER" + 3D X BACKGROUND)
+   ========================================================================== */
+.sponsors-hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 540px;
+  margin-top: 88px;
+  background-color: #000000;
+  background-image: url('../assets/Sponsors/hero.png');
+  background-repeat: no-repeat;
+  background-position: right center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 48px 0;
+  box-sizing: border-box;
+}
+
+/* Smooth fade on bottom 15% of hero banner to blend seamlessly into pure black */
+.sponsors-hero-section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 120px;
+  background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.4) 30%, rgba(0, 0, 0, 0.85) 75%, #000000 100%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.sponsors-hero-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 48px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 2;
+}
+
+.sponsors-hero-content {
+  max-width: 540px;
+}
+
+.hero-eyebrow-red {
+  font-family: var(--font-sora);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red-primary);
+  margin-bottom: 16px;
+  font-weight: 700;
+  display: block;
+}
+
+.hero-eyebrow-red .eyebrow-x {
+  text-transform: lowercase;
+}
+
+.sponsors-hero-title {
+  font-family: var(--font-sora);
+  font-weight: 800;
+  font-size: clamp(38px, 4.4vw, 54px);
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  margin: 0 0 20px;
+}
+
+.sponsors-hero-title .title-white {
+  color: var(--text-white);
+  display: block;
+}
+
+.sponsors-hero-title .title-red {
+  color: var(--red-primary);
+  display: block;
+}
+
+.sponsors-hero-p {
+  font-family: var(--font-body);
+  font-size: 15.5px;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.6;
+  margin: 0 0 32px;
+  max-width: 480px;
+}
+
+.btn-hero-partner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--red-primary);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-family: var(--font-sora);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 26px;
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(235, 0, 40, 0.45);
+  transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+.btn-hero-partner:hover {
+  background: var(--red-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(235, 0, 40, 0.65);
+}
+
+.btn-arrow-svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.btn-hero-partner:hover .btn-arrow-svg {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   2. "BRANDS THAT BELIEVE" SECTION (10 CARDS GRID — 5 COLUMNS X 2 ROWS)
+   ========================================================================== */
+.brands-believe-section {
+  max-width: 1380px;
+  margin: 60px auto 100px;
+  padding: 0 48px;
+  text-align: center;
+}
+
+.section-eyebrow-center {
+  font-family: var(--font-sora);
+  font-size: 12.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--red-primary);
+  margin-bottom: 12px;
+  font-weight: 700;
+  display: block;
+}
+
+.section-title-center {
+  font-family: var(--font-sora);
+  font-size: clamp(32px, 3.8vw, 44px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  color: var(--text-white);
+  margin: 0 auto 48px;
+}
+
+.section-title-center .highlight-red {
+  color: var(--red-primary);
+}
+
+.section-title-center .sub-x {
+  text-transform: lowercase;
+  font-size: 0.88em;
+  position: relative;
+  top: -0.05em;
+  color: var(--red-primary);
+}
+
+/* 5-Column Responsive Cards Grid matching Figma */
+.brands-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.brand-card {
+  background: #0C0C0C;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 20px 16px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 180px;
+  min-width: 0;
+  text-decoration: none;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4);
+}
+
+.brand-card:hover {
+  border-color: var(--red-primary);
+  transform: translateY(-4px);
+  background: #141414;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6), 0 0 20px rgba(235, 0, 40, 0.25);
+}
+
+.brand-card-top-label {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--red-primary);
+  font-weight: 700;
+  margin-bottom: 14px;
+  text-align: center;
+  line-height: 1.25;
+  display: block;
+  width: 100%;
+  word-break: break-word;
+  text-wrap: balance;
+  transition: color 0.2s ease;
+}
+
+.brand-card:hover .brand-card-top-label {
+  color: #FFFFFF;
+}
+
+.brand-logo-wrapper {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px 0;
+  min-width: 0;
+}
+
+.brand-square-logo {
+  max-width: 90%;
+  max-height: 75px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  filter: brightness(0.96);
+}
+
+.brand-card:hover .brand-square-logo {
+  transform: scale(1.04);
+  filter: brightness(1.08);
+}
+
+/* ==========================================================================
+   3. "WHY PARTNER WITH TEDxIETLUCKNOW?" SECTION (4 PILLARS + CTA)
+   ========================================================================== */
+.why-partner-section {
+  max-width: 1380px;
+  margin: 0 auto 100px;
+  padding: 0 48px;
+  text-align: center;
+}
+
+.why-partner-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  margin-bottom: 44px;
+}
+
+.why-card {
+  background: radial-gradient(circle at 50% 28%, rgba(235, 0, 40, 0.16) 0%, transparent 68%), #0D0D0D;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 40px 24px 32px;
+  min-width: 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(235, 0, 40, 0.5);
+  background: radial-gradient(circle at 50% 28%, rgba(235, 0, 40, 0.28) 0%, transparent 72%), #121212;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6), 0 0 24px rgba(235, 0, 40, 0.22);
+}
+
+.why-card-icon-wrap {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.why-card-icon {
+  width: 64px;
+  height: 64px;
+  display: block;
+  object-fit: contain;
+  transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1), filter 0.3s ease;
+  filter: drop-shadow(0 0 8px rgba(235, 0, 40, 0.35));
+}
+
+.why-card:hover .why-card-icon {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 14px rgba(235, 0, 40, 0.65));
+}
+
+.why-card-title {
+  font-family: var(--font-sora);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-white);
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+
+.why-card-text {
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.why-partner-cta-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.btn-explore-partner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #050505;
+  border: 1.5px solid var(--red-primary);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-family: var(--font-sora);
+  font-size: 14.5px;
+  font-weight: 600;
+  padding: 12px 28px;
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+  transition: all 0.25s ease;
+}
+
+.btn-explore-partner:hover {
+  background: var(--red-primary);
+  color: #FFFFFF;
+  box-shadow: 0 6px 22px rgba(235, 0, 40, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-explore-partner:hover .btn-arrow-svg {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   4. BOTTOM CTA BANNER (RED WAVE PATTERN — EXACT FROM SPEAKERS / FIGMA)
+   ========================================================================== */
+.speaker-cta-banner {
+  position: relative;
+  width: 100%;
+  height: 269px;
+  background: #050505;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+
+/* Remove bottom line / footer top border on sponsors page for seamless dark transition */
+.sponsors-page-body .footer {
+  border-top: none !important;
+}
+
+.cta-ribbon-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 16%, black 84%, transparent 100%),
+                      linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, black 16%, black 84%, transparent 100%),
+              linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+.cta-ribbon-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, #050505 0%, transparent 18%, transparent 82%, #050505 100%),
+              linear-gradient(to right, #050505 0%, transparent 6%, transparent 94%, #050505 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.cta-ribbon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.cta-banner-stage {
+  max-width: 1440px;
+  height: 269px;
+  margin: 0 auto;
+  padding: 0 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 3;
+}
+
+.cta-banner-title {
+  font-family: var(--font-sora);
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 1.18;
+  color: var(--text-white);
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.cta-banner-title .text-ted-red {
+  color: var(--red-primary);
+}
+
+.cta-banner-subtext {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 22px;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+.cta-actions-block {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.btn-cta-primary {
+  padding: 12px 24px;
+  height: 48px;
+  background: var(--red-primary);
+  color: var(--text-white);
+  border-radius: 8px;
+  font-family: var(--font-sora);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 18px rgba(235, 0, 40, 0.45);
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.btn-cta-primary:hover {
+  background: var(--red-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(235, 0, 40, 0.65);
+}
+
+.btn-cta-secondary {
+  padding: 12px 24px;
+  height: 48px;
+  background: #000000;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  color: var(--text-white);
+  border-radius: 8px;
+  font-family: var(--font-sora);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.btn-cta-secondary:hover {
+  border-color: var(--red-primary);
+  color: var(--red-primary);
+  transform: translateY(-2px);
+}
+
+.cta-arrow-svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.btn-cta-primary:hover .cta-arrow-svg,
+.btn-cta-secondary:hover .cta-arrow-svg {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   5. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1200px) {
+  .brands-grid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .sponsors-hero-section {
+    min-height: 480px;
+    padding: 110px 0 50px;
+    background-position: 80% center;
+  }
+  .sponsors-hero-container {
+    padding: 0 32px;
+  }
+  .sponsors-hero-content {
+    max-width: 480px;
+  }
+  .sponsors-hero-title {
+    font-size: clamp(34px, 5.5vw, 44px);
+  }
+  .brands-believe-section,
+  .why-partner-section {
+    padding: 0 32px;
+    margin-bottom: 80px;
+  }
+  .brands-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .why-partner-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+  .cta-banner-stage {
+    padding: 0 32px;
+  }
+  .cta-banner-title {
+    font-size: 32px;
+  }
+}
+
+@media (max-width: 680px) {
+  .navbar {
+    padding: 0 16px;
+    height: 64px;
+    overflow: hidden;
+  }
+  .logo-img {
+    max-width: 170px !important;
+    height: auto !important;
+  }
+  .logo-sub {
+    display: none !important;
+  }
+  .sponsors-hero-section {
+    min-height: auto;
+    margin-top: 64px;
+    padding: 24px 0 32px;
+    background-position: 85% center;
+  }
+  .sponsors-hero-container {
+    padding: 0 16px;
+  }
+  .sponsors-hero-content {
+    max-width: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.92) 0%, rgba(0, 0, 0, 0.82) 60%, rgba(0, 0, 0, 0.5) 100%);
+    padding: 24px 18px;
+    border-radius: 16px;
+    backdrop-filter: blur(6px);
+  }
+  .sponsors-hero-title {
+    font-size: clamp(24px, 6.5vw, 30px);
+    word-break: break-word;
+  }
+  .sponsors-hero-p {
+    font-size: 14.5px;
+    margin-bottom: 24px;
+  }
+  .btn-hero-partner {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+  .brands-believe-section,
+  .why-partner-section {
+    padding: 0 16px;
+    margin-bottom: 60px;
+  }
+  .section-title-center {
+    font-size: 26px;
+    margin-bottom: 32px;
+  }
+  .brands-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .brand-card {
+    min-height: 155px;
+    padding: 14px 10px 12px;
+  }
+  .brand-card-top-label {
+    font-size: 9.5px;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+  .brand-square-logo {
+    max-height: 55px;
+  }
+  .why-partner-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .why-card {
+    padding: 30px 20px 24px;
+  }
+  .btn-explore-partner {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+  .speaker-cta-banner {
+    height: auto;
+    min-height: 280px;
+    padding: 44px 0;
+  }
+  .cta-banner-stage {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    height: auto;
+    padding: 0 20px;
+  }
+  .cta-banner-title {
+    font-size: clamp(20px, 5.8vw, 24px);
+    line-height: 1.2;
+    word-break: break-word;
+  }
+  .cta-banner-subtext {
+    font-size: 14px;
+  }
+  .cta-actions-block {
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+  }
+  .btn-cta-primary,
+  .btn-cta-secondary {
+    width: 100%;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+}

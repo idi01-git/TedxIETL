@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" fill="none">
+  <!-- Radio Wave / Broadcast icon -->
+  <g transform="translate(20, 15)">
+    <circle cx="35" cy="35" r="32" fill="#E62B1E" fill-opacity="0.12" stroke="#E62B1E" stroke-width="2"/>
+    <circle cx="35" cy="38" r="3.5" fill="#E62B1E"/>
+    <path d="M29 32a9 9 0 0 1 12 0m-16-6a17 17 0 0 1 20 0m-24-6a25 25 0 0 1 28 0" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="100" y="44" font-family="'Bebas Neue', 'Sora', sans-serif" font-size="28" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">WAVE 104 FM</text>
+  <text x="101" y="66" font-family="'Inter', sans-serif" font-size="12" font-weight="600" letter-spacing="2.5" fill="#E62B1E">OFFICIAL BROADCAST PARTNER</text>
+</svg>

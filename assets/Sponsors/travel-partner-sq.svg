@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <rect width="240" height="240" rx="20" fill="#141414"/>
+  <!-- Airplane & Compass -->
+  <circle cx="120" cy="95" r="54" fill="#E62B1E" fill-opacity="0.12" stroke="#E62B1E" stroke-width="2.5"/>
+  <path d="M98 98l20-5 13-26 7 1-6 26 19 5 7-6 5 1-3 9 3 9-5 1-7-6-19 5 6 26-7 1-13-26-20-5z" fill="#FFFFFF"/>
+  <circle cx="120" cy="95" r="5" fill="#E62B1E"/>
+  <text x="120" y="174" text-anchor="middle" font-family="'Bebas Neue', 'Sora', sans-serif" font-size="26" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">VOYAGER MOBILITY</text>
+  <text x="120" y="196" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#E62B1E">TRAVELLING PARTNER</text>
+</svg>

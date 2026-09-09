@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" fill="none">
+  <!-- Culinary & Gourmet Brand Mark -->
+  <g transform="translate(20, 15)">
+    <circle cx="35" cy="35" r="32" fill="#E62B1E" fill-opacity="0.12" stroke="#E62B1E" stroke-width="2"/>
+    <!-- Fork & Spoon crossed icon -->
+    <path d="M26 22v14a4 4 0 0 0 4 4v16h2V40a4 4 0 0 0 4-4V22h-2v11h-2V22h-2v11h-2V22h-2z" fill="#E62B1E"/>
+    <path d="M42 22a6 6 0 0 0-6 6c0 5 4 8 5 9v19h2V37c1-1 5-4 5-9a6 6 0 0 0-6-6z" fill="#FFFFFF"/>
+  </g>
+  <text x="100" y="44" font-family="'Bebas Neue', 'Sora', sans-serif" font-size="28" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">GUSTO CULINARY</text>
+  <text x="101" y="66" font-family="'Inter', sans-serif" font-size="12" font-weight="600" letter-spacing="2.5" fill="#E62B1E">OFFICIAL FOODING PARTNER</text>
+</svg>

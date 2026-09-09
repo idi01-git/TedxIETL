@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <!-- Clean White/Dark Square Vector Mark -->
+  <rect width="240" height="240" rx="20" fill="#141414"/>
+  <circle cx="120" cy="95" r="54" fill="#E62B1E" fill-opacity="0.12" stroke="#E62B1E" stroke-width="2.5"/>
+  <!-- Fork & Knife Icon -->
+  <path d="M106 72v22a6 6 0 0 0 6 6v26h4v-26a6 6 0 0 0 6-6V72h-3v18h-3V72h-3v18h-3V72h-4z" fill="#E62B1E"/>
+  <path d="M132 72a9 9 0 0 0-9 9c0 8 6 13 7 15v30h4v-30c1-2 7-7 7-15a9 9 0 0 0-9-9z" fill="#FFFFFF"/>
+  <text x="120" y="174" text-anchor="middle" font-family="'Bebas Neue', 'Sora', sans-serif" font-size="26" font-weight="700" letter-spacing="1.5" fill="#FFFFFF">GUSTO CULINARY</text>
+  <text x="120" y="196" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="2" fill="#E62B1E">FOODING PARTNER</text>
+</svg>
